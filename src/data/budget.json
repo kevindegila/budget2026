@@ -1,0 +1,5202 @@
+{
+  "metadata": {
+    "titre": "Budget de l'État Béninois 2026-2028",
+    "source": "Budget Citoyen 2026 et Documents de Programmation Pluriannuelle des Dépenses (DPPD)",
+    "annee_reference": 2026,
+    "date_extraction": "2026-02-05",
+    "devise": "FCFA",
+    "nombre_ministeres": 21
+  },
+  "budget_loi_finances": {
+    "total_2025": 3551005000000,
+    "total_2026": 3783984000000,
+    "evolution_pct": 6.6,
+    "evolution_montant": 232979000000
+  },
+  "structure_budget": {
+    "budget_general": 2936333000000,
+    "fonds_retraites_fnrb": 90600000000,
+    "comptes_affectation_speciale": 38200000000,
+    "total_depenses_etat": 3065133000000
+  },
+  "ressources": {
+    "total": 2645976000000,
+    "recettes_fiscales": 2355800000000,
+    "recettes_fiscales_dgi": 1473400000000,
+    "recettes_fiscales_dgd": 882400000000,
+    "recettes_non_fiscales": 207500000000,
+    "dons_budgetaires": 20000000000,
+    "fonds_concours": 54676000000
+  },
+  "depenses_nature": {
+    "personnel": 643761000000,
+    "biens_services": 225510000000,
+    "transferts": 588079000000,
+    "investissements": 1211683000000,
+    "interets_dette": 267300000000,
+    "pensions_retraites": 90600000000,
+    "comptes_affectation_speciale": 38200000000
+  },
+  "repartition_sectorielle": {
+    "affaires_economiques": {
+      "montant": 757247000000,
+      "pct": 24.7
+    },
+    "services_generaux": {
+      "montant": 632477000000,
+      "pct": 20.6
+    },
+    "enseignement": {
+      "montant": 609583000000,
+      "pct": 19.9
+    },
+    "logement_equipements": {
+      "montant": 368289000000,
+      "pct": 12.0
+    },
+    "sante": {
+      "montant": 198055000000,
+      "pct": 6.5
+    },
+    "protection_sociale": {
+      "montant": 147414000000,
+      "pct": 4.8
+    },
+    "ordre_securite": {
+      "montant": 133893000000,
+      "pct": 4.4
+    },
+    "defense": {
+      "montant": 104633000000,
+      "pct": 3.4
+    },
+    "culture_loisirs": {
+      "montant": 71550000000,
+      "pct": 2.3
+    },
+    "environnement": {
+      "montant": 41993000000,
+      "pct": 1.4
+    }
+  },
+  "indicateurs_macro": {
+    "pib_nominal_2026": 15545900000000,
+    "croissance_pib": 7.5,
+    "inflation": 2.0,
+    "pression_fiscale": 14.4,
+    "dette_pib": 50.5,
+    "deficit_budgetaire_pct": -2.7,
+    "deficit_budgetaire_montant": 419157000000
+  },
+  "totaux": {
+    "budget_total_2026": 2127426467488,
+    "budget_total_2027": 2252819884291,
+    "budget_total_2028": 2402226072991,
+    "ressources_interieures": 757097379156,
+    "ressources_exterieures": 216941812752,
+    "personnel_total": 147771566397,
+    "investissements_total": 666347609711,
+    "effectifs_total_2026": 56224,
+    "nombre_programmes": 73,
+    "nombre_projets": 118
+  },
+  "ministeres": [
+    {
+      "code": "MCVT",
+      "nom_complet": "Ministere du Cadre de Vie et des Transports charge du Developpement Durable",
+      "budget": {
+        "2025": {
+          "ae": 694893053263,
+          "cp": 359880873897
+        },
+        "2026": {
+          "ae": 461532190060,
+          "cp": 455764058393
+        },
+        "2027": {
+          "ae": 564298603096,
+          "cp": 572750743958
+        },
+        "2028": {
+          "ae": 730017398203,
+          "cp": 757254220260
+        }
+      },
+      "ressources": {
+        "interieures": 311372745641,
+        "exterieures": 144391312752,
+        "emprunts": 144391312752,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 6446555833,
+        "biens_services": 3998576000,
+        "transferts": 5827371000,
+        "investissements": 439491555560
+      },
+      "programmes": [
+        {
+          "code": "085",
+          "nom": "Pilotage et soutien aux services du MCVT",
+          "budget_2026": 15000000000,
+          "objectif": "Renforcer les capacites institutionnelles, techniques et operationnelles du Ministere",
+          "actions": [
+            "Renforcement des capacites institutionnelles selon une approche inclusive",
+            "Modernisation et digitalisation du systeme d'informations",
+            "Amelioration du dispositif de mobilisation des ressources"
+          ]
+        },
+        {
+          "code": "086",
+          "nom": "Environnement, Forets et climat",
+          "budget_2026": 50000000000,
+          "objectif": "Ameliorer la gestion des differentes composantes de l'environnement et renforcer la resilience aux changements climatiques",
+          "actions": [
+            "Amelioration de la gestion des composantes de l'environnement",
+            "Renforcement de la resilience aux changements climatiques",
+            "Valorisation du capital naturel",
+            "Protection de la biodiversite et des ressources forestieres"
+          ]
+        },
+        {
+          "code": "087",
+          "nom": "Infrastructures et Transports",
+          "budget_2026": 300000000000,
+          "objectif": "Developper un systeme de transport multimodal economiquement performant",
+          "actions": [
+            "Amelioration du reseau de transports terrestres",
+            "Gestion et entretien du patrimoine routier",
+            "Developpement des infrastructures portuaires, maritimes et fluvio-lagunaires",
+            "Extension et modernisation du systeme de transport aerien"
+          ]
+        },
+        {
+          "code": "088",
+          "nom": "Villes et territoires durables",
+          "budget_2026": 50000000000,
+          "objectif": "Optimiser la mise en place des infrastructures structurantes de soutien au developpement regional et local",
+          "actions": [
+            "Amenagement du territoire pour un developpement equilibre",
+            "Developpement urbain et villes durables",
+            "Assainissement et voirie urbaine"
+          ]
+        },
+        {
+          "code": "089",
+          "nom": "Construction et Habitat",
+          "budget_2026": 40764058393,
+          "objectif": "Construire des infrastructures d'accueil des administrations publiques et faciliter l'acces au logement",
+          "actions": [
+            "Construction des edifices publics",
+            "Promotion de l'habitat et du logement abordable",
+            "Promotion des materiaux locaux de construction"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de couverture du reseau routier",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Lineaire de routes bitumees",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "km"
+        },
+        {
+          "nom": "Taux de couverture forestiere",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Emissions de GES evitees",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "tonnes CO2"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projets routiers structurants",
+          "budget": 200000000000,
+          "description": "Construction et rehabilitation des routes nationales et regionales"
+        },
+        {
+          "nom": "Developpement des infrastructures portuaires",
+          "budget": 50000000000,
+          "description": "Modernisation du port de Cotonou et developpement des infrastructures maritimes"
+        },
+        {
+          "nom": "Projets d'assainissement urbain",
+          "budget": 30000000000,
+          "description": "Assainissement des villes et gestion des dechets"
+        },
+        {
+          "nom": "Programme national de reboisement",
+          "budget": 10000000000,
+          "description": "Restauration des terres degradees et reconstitution des paysages forestiers"
+        },
+        {
+          "nom": "Strategie de developpement a faible intensite de carbone",
+          "budget": 0,
+          "description": "Mise en oeuvre de la strategie de developpement resilient aux changements climatiques"
+        }
+      ],
+      "effectifs": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 0
+      }
+    },
+    {
+      "code": "021",
+      "nom_complet": "Ministere des Enseignements Secondaire, Technique et de la Formation Professionnelle",
+      "acronyme": "MESTFP",
+      "mission": "Conception, mise en oeuvre et suivi de la politique generale de l'Etat en matiere d'enseignement secondaire, technique et de la formation professionnelle",
+      "budget": {
+        "2025": {
+          "ae": 57835443851,
+          "cp": 190835496673
+        },
+        "2026": {
+          "ae": 182969848738,
+          "cp": 311052254513
+        },
+        "2027": {
+          "ae": 138217191005,
+          "cp": 274056810168
+        },
+        "2028": {
+          "ae": 73989526126,
+          "cp": 216789373679
+        }
+      },
+      "evolution_budgetaire": {
+        "augmentation_2025_2026": {
+          "montant": 120216757840,
+          "taux": 63,
+          "commentaire": "Hausse imputable a l'augmentation des depenses en capital de pres de 126 milliards"
+        }
+      },
+      "ressources": {
+        "2025": {
+          "interieures": 153267423308,
+          "exterieures": {
+            "total": 37568073365,
+            "emprunts": 30189000000,
+            "dons": 7379073365
+          }
+        },
+        "2026": {
+          "interieures": 158154113411,
+          "exterieures": {
+            "total": 152898141102,
+            "emprunts": 123962131742,
+            "dons": 28936009360
+          }
+        },
+        "2027": {
+          "interieures": 183486892985,
+          "exterieures": {
+            "total": 90569917183,
+            "emprunts": 72448986504,
+            "dons": 18120930679
+          }
+        },
+        "2028": {
+          "interieures": 192308825305,
+          "exterieures": {
+            "total": 24480548374,
+            "emprunts": 14766430694,
+            "dons": 9714117680
+          }
+        }
+      },
+      "depenses_par_nature": {
+        "2025": {
+          "personnel": 94943069822,
+          "biens_services": 28098580000,
+          "transferts_courants": 9958403000,
+          "investissements": 57835443851
+        },
+        "2026": {
+          "personnel": 90025422775,
+          "biens_services": 31273670000,
+          "transferts_courants": 6783313000,
+          "investissements": 182969848738
+        },
+        "2027": {
+          "personnel": 97782636163,
+          "biens_services": 28098580000,
+          "transferts_courants": 9958403000,
+          "investissements": 138217191005
+        },
+        "2028": {
+          "personnel": 104742864553,
+          "biens_services": 28098580000,
+          "transferts_courants": 9958403000,
+          "investissements": 73989526126
+        }
+      },
+      "programmes": [
+        {
+          "code": "058",
+          "nom": "Pilotage et soutien aux services du Ministere",
+          "objectif": "Ameliorer la gouvernance du sous-secteur des Enseignements Secondaire General, Technique, de la Formation Professionnelle, de l'Alphabetisation et de la promotion des langues nationales",
+          "responsable": "Zakariyaou ABOUDOU MAMAM",
+          "poste_responsable": "Directeur de la Planification, de l'Administration et des Finances",
+          "budget_2026": {
+            "total": 97122640258,
+            "personnel": 91066642323,
+            "biens_services": 5705997935,
+            "transferts": 350000000
+          },
+          "actions": [
+            "Pilotage et coordination",
+            "Planification, programmation et suivi-evaluation",
+            "Ressources humaines, materielles et financieres",
+            "Information et archives",
+            "Pilotage de la decentralisation et de la deconcentration"
+          ]
+        },
+        {
+          "code": "059",
+          "nom": "Enseignement secondaire general",
+          "objectif": "Promouvoir l'acces a un Enseignement Secondaire General equitable et de qualite",
+          "budget_2026": {
+            "total": 32442512737,
+            "personnel": 2863626672,
+            "biens_services": 24080929065,
+            "transferts": 4412957000,
+            "investissements": 1085000000
+          },
+          "actions": [
+            "Pilotage et gouvernance a l'ESG",
+            "Acces, equite et retention a l'ESG",
+            "Qualite des apprentissages a l'ESG"
+          ],
+          "statistiques": {
+            "etablissements_publics": 880,
+            "etablissements_prives": 1025,
+            "taux_couverture_heures_1er_cycle": "29%",
+            "taux_couverture_heures_2nd_cycle": "32.8%"
+          }
+        },
+        {
+          "code": "060",
+          "nom": "Enseignement et Formation Techniques et Professionnels (EFTP)",
+          "objectif": "Former des professionnels epanouis et aptes a repondre aux besoins d'une economie stable, durable et inclusive",
+          "actions": [
+            "Pilotage et gouvernance de l'EFTP",
+            "Acces, equite et retention a l'EFTP",
+            "Qualite et efficacite de l'EFTP"
+          ],
+          "statistiques": {
+            "etablissements_publics": 44,
+            "etablissements_prives": 170,
+            "eleves_2023": 30599,
+            "croissance_2016_2023": "56.09%"
+          }
+        },
+        {
+          "code": "061",
+          "nom": "Alphabetisation et Promotion des Langues Nationales",
+          "objectif": "Promouvoir une alphabetisation permettant de favoriser l'autonomisation des populations a travers la valorisation des langues nationales",
+          "actions": [
+            "Pilotage et gouvernance de l'alphabetisation",
+            "Acces et equite en alphabetisation",
+            "Qualite de l'alphabetisation"
+          ],
+          "statistiques": {
+            "taux_analphabetisme_2018": "41.7%",
+            "population_cible": "Analphabetes de 15 ans et plus"
+          }
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de couverture des heures par les enseignants du MESTFP",
+          "valeur_reference": 80,
+          "cible_2026": 85,
+          "cible_2027": 90,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de mise en oeuvre des recommandations des revues semestrielles",
+          "valeur_reference": 66.66,
+          "cible_2026": 95,
+          "cible_2027": 98,
+          "cible_2028": 98,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution physique du PTA",
+          "valeur_reference": 80,
+          "cible_2026": 95,
+          "cible_2027": 95,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion des agents impactes par les actes de carriere parus",
+          "valeur_reference": 0,
+          "cible_2026": 80,
+          "cible_2027": 90,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution financiere du budget hors salaires",
+          "valeur_reference": 53.25,
+          "cible_2026": 75,
+          "cible_2027": 80,
+          "cible_2028": 85,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution des programmes d'etude a l'ESG",
+          "valeur_reference": 93,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de transition CM2-6ieme",
+          "valeur_reference": 82,
+          "cible_2026": 83,
+          "cible_2027": 84,
+          "cible_2028": 85,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux brut de scolarisation au 1er cycle de l'ESG",
+          "valeur_reference": 56,
+          "cible_2026": 55.5,
+          "cible_2027": 57.5,
+          "cible_2028": 60,
+          "unite": "%"
+        },
+        {
+          "nom": "Indice de parite fille/garcon 1er et 2nd cycles",
+          "valeur_reference": 52,
+          "cible_2026": 55,
+          "cible_2027": 55,
+          "cible_2028": 57,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de reussite au BEPC",
+          "valeur_reference": 66,
+          "cible_2026": 70,
+          "cible_2027": 71,
+          "cible_2028": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de reussite au BAC",
+          "valeur_reference": 60,
+          "cible_2026": 65,
+          "cible_2027": 66,
+          "cible_2028": 67,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet DEFI-Pro",
+          "description": "Developpement de l'Enseignement technique, de la Formation et de l'Insertion Professionnelle",
+          "partenaire": "Agence Francaise de Developpement (AFD)",
+          "type": "Subvention/Pret"
+        },
+        {
+          "nom": "Projet PCREI-ESG",
+          "description": "Projet de construction et rehabilitation des etablissements de l'ESG",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Strategie Nationale de l'EFTP",
+          "description": "Mise en oeuvre de la Strategie Nationale de l'Enseignement et la Formation Techniques et Professionnels",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Strategie de relance de l'ESG",
+          "description": "Elaboration et mise en oeuvre de la strategie de relance de l'enseignement secondaire general",
+          "statut": "En cours"
+        }
+      ],
+      "effectifs": {
+        "2024": {
+          "total": 790,
+          "categorie_A": 502,
+          "categorie_B": 105,
+          "categorie_C": 76,
+          "categorie_D": 82,
+          "categorie_E": 14,
+          "autres": 11
+        },
+        "2025": {
+          "total": 840,
+          "categorie_A": 495,
+          "categorie_B": 125,
+          "categorie_C": 85,
+          "categorie_D": 102,
+          "categorie_E": 14,
+          "autres": 19
+        },
+        "2026": {
+          "total": 805,
+          "categorie_A": 465,
+          "categorie_B": 121,
+          "categorie_C": 85,
+          "categorie_D": 102,
+          "categorie_E": 13,
+          "autres": 19
+        },
+        "2027": {
+          "total": 804,
+          "categorie_A": 465,
+          "categorie_B": 121,
+          "categorie_C": 85,
+          "categorie_D": 102,
+          "categorie_E": 12,
+          "autres": 19
+        },
+        "2028": {
+          "total": 775,
+          "categorie_A": 465,
+          "categorie_B": 121,
+          "categorie_C": 85,
+          "categorie_D": 102,
+          "categorie_E": null,
+          "autres": 2
+        }
+      },
+      "contexte": {
+        "plan_strategique": "Plan Sectoriel de l'Education Post 2015 (2018-2030)",
+        "strategie_eftp": "Strategie Nationale de l'Enseignement et la Formation Techniques et Professionnels",
+        "alignement_pag": "PAG 2021-2026, Pilier 2, Axe strategique 5: Promotion d'une education de qualite et de l'EFTP",
+        "vision_2060": "Le Benin est un pays-phare, un pays de culture convergente et rayonnante avec une education efficace et performante"
+      },
+      "partenaires_techniques_financiers": [
+        "AFD (Agence Francaise de Developpement)",
+        "Banque Mondiale",
+        "UNICEF",
+        "UNESCO",
+        "Cooperation SUISSE",
+        "Cooperation ALLEMANDE",
+        "BAD",
+        "AGT",
+        "KFW",
+        "Fonds OPEP",
+        "FSD",
+        "Union Europeenne",
+        "BOAD",
+        "AID"
+      ],
+      "actions_genre": {
+        "exoneration_filles": "Exoneration des frais de scolarite des filles du 1er cycle et extension experimentale au 2nd cycle dans 20 communes defavorisees",
+        "montant_annuel": 3000000000,
+        "subvention_filles_eftp": "Subvention au tiers des frais de scolarite des filles dans les filieres industrielles",
+        "lycees_jeunes_filles": 6,
+        "cellule_genre": "Cellule Genre et Environnement (CGE) operationnelle"
+      },
+      "organismes_sous_tutelle": [
+        "Ecole de formation du personnel d'encadrement de l'education nationale (EFPEEN)",
+        "Institut national d'ingenierie de formation et de renforcement des capacites des formateurs (INIFRCF)"
+      ]
+    },
+    {
+      "code": "022",
+      "nom_complet": "Ministere des Enseignements Maternel et Primaire",
+      "acronyme": "MEMP",
+      "mission": "Conception, mise en oeuvre et suivi de la politique generale de l'Etat en matiere d'education, d'enseignement et de formation pour les enseignements maternel et primaire",
+      "budget": {
+        "2025": {
+          "ae": 6973200000,
+          "cp": 216186617026
+        },
+        "2026": {
+          "ae": 7473200000,
+          "cp": 210069218994
+        },
+        "2027": {
+          "ae": 8171860000,
+          "cp": 218818789298
+        },
+        "2028": {
+          "ae": 8880453000,
+          "cp": 227302562514
+        }
+      },
+      "ressources": {
+        "2026": {
+          "interieures": 210069218994,
+          "exterieures": {
+            "total": 0,
+            "emprunts": 0,
+            "dons": 0
+          }
+        },
+        "2027": {
+          "interieures": 218818789298,
+          "exterieures": {
+            "total": 0,
+            "emprunts": 0,
+            "dons": 0
+          }
+        },
+        "2028": {
+          "interieures": 227302562514,
+          "exterieures": {
+            "total": 0,
+            "emprunts": 0,
+            "dons": 0
+          }
+        }
+      },
+      "depenses_par_nature": {
+        "2025": {
+          "personnel": 150455330026,
+          "biens_services": 22652542000,
+          "transferts_courants": 36105545000,
+          "investissements": 6973200000
+        },
+        "2026": {
+          "personnel": 139837931994,
+          "biens_services": 22652542000,
+          "transferts_courants": 40105545000,
+          "investissements": 7473200000
+        },
+        "2027": {
+          "personnel": 148209917043,
+          "biens_services": 22331467255,
+          "transferts_courants": 40105545000,
+          "investissements": 8171860000
+        },
+        "2028": {
+          "personnel": 156301621125,
+          "biens_services": 22014943389,
+          "transferts_courants": 40105545000,
+          "investissements": 8880453000
+        }
+      },
+      "programmes": [
+        {
+          "code": "062",
+          "nom": "Pilotage et soutien aux services",
+          "objectif": "Ameliorer le management strategique du sous-secteur",
+          "responsable": "ESSOUN Olatoundji Martin",
+          "poste_responsable": "Directeur de la Planification de l'Administration et des Finances",
+          "budget_2026": {
+            "total": 153158506992,
+            "personnel": 134783905710,
+            "biens_services": 18074601282,
+            "transferts": 300000000
+          },
+          "actions": [
+            "Pilotage et coordination du ministere",
+            "Planification, programmation et suivi-evaluation",
+            "Gestion des ressources humaines, materielles, financieres du ministere",
+            "Pilotage de la decentralisation et de la deconcentration",
+            "Information, archives sur l'action du ministere"
+          ]
+        },
+        {
+          "code": "063",
+          "nom": "Acces, Equite, Retention",
+          "objectif": "Creer les conditions favorisant l'entree des jeunes ecoliers dans le systeme educatif, leur maintien tout en assurant la justice sociale et l'egalite des chances",
+          "actions": [
+            "Accroissement de l'acces au prescolaire et au primaire",
+            "Generalisation de la mesure des sous-cycles",
+            "Prise en charge des enfants descolarises et non scolarises",
+            "Integration des enfants a besoins specifiques",
+            "Poursuite de la construction et de l'equipement des infrastructures scolaires",
+            "Renforcement du systeme de l'alimentation scolaire"
+          ]
+        },
+        {
+          "code": "064",
+          "nom": "Qualite des Enseignements",
+          "objectif": "Ameliorer la qualite des enseignements et apprentissages dans le sous-secteur",
+          "actions": [
+            "Respect du calendrier scolaire et du temps d'apprentissage des eleves",
+            "Renforcement des competences pedagogiques des enseignants",
+            "Mise en place d'un systeme d'evaluation regulier des acquis scolaires",
+            "Reorganisation de l'apprentissage des mathematiques et du francais",
+            "Developpement des Projet-Ecole"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux brut de scolarisation au primaire",
+          "valeur_reference": "121.76%",
+          "annee_reference": 2024,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux brut de prescolarisation a la maternelle",
+          "valeur_reference": "13.82%",
+          "annee_reference": 2024,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'achevement",
+          "valeur_reference": "68.88%",
+          "annee_reference": 2024,
+          "unite": "%"
+        },
+        {
+          "nom": "Nombre de controles, audits ou inspection de gestion effectues",
+          "valeur_reference": 90,
+          "cible_2026": 90,
+          "cible_2027": 90,
+          "cible_2028": 95,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Delai de publication de l'annuaire statistique",
+          "valeur_reference": 3,
+          "cible_2026": 3,
+          "cible_2027": 3,
+          "cible_2028": 3,
+          "unite": "mois"
+        },
+        {
+          "nom": "Taux d'execution financiere hors salaires",
+          "valeur_reference": 100,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de connectivite des services du MEMP",
+          "valeur_reference": 80,
+          "cible_2026": 90,
+          "cible_2027": 90,
+          "cible_2028": 95,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Programme de construction de salles de classe",
+          "description": "Construction de 6000 salles de classes a l'horizon 2026 (PAG)",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Programme d'alimentation scolaire",
+          "description": "Extension de la couverture des cantines scolaires a 100% des ecoles",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Mise en place du SIGE",
+          "description": "Systeme d'Information pour la Gestion de l'Education",
+          "statut": "En cours"
+        }
+      ],
+      "effectifs": {
+        "2024": {
+          "total": 28657,
+          "categorie_A": 554,
+          "categorie_B": 16483,
+          "categorie_C": 10784,
+          "categorie_D": 418,
+          "categorie_E": 418
+        },
+        "2025": {
+          "total": 27188,
+          "categorie_A": 429,
+          "categorie_B": 20198,
+          "categorie_C": 5571,
+          "categorie_D": 721,
+          "categorie_E": 269,
+          "masculin": 19426,
+          "feminin": 7762
+        },
+        "2026": {
+          "total": 27188,
+          "categorie_A": 429,
+          "categorie_B": 20198,
+          "categorie_C": 5571,
+          "categorie_D": 721,
+          "categorie_E": 269,
+          "masculin": 19426,
+          "feminin": 7762
+        },
+        "2027": {
+          "total": 27188,
+          "categorie_A": 429,
+          "categorie_B": 20198,
+          "categorie_C": 5571,
+          "categorie_D": 721,
+          "categorie_E": 269,
+          "masculin": 19426,
+          "feminin": 7762
+        },
+        "2028": {
+          "total": 27188,
+          "categorie_A": 429,
+          "categorie_B": 20198,
+          "categorie_C": 5571,
+          "categorie_D": 721,
+          "categorie_E": 269,
+          "masculin": 19426,
+          "feminin": 7762
+        }
+      },
+      "contexte": {
+        "plan_strategique": "PSE 2018-2030 (Plan Sectoriel de l'Education)",
+        "alignement_odd": "ODD 4 - Education de qualite",
+        "alignement_pag": "PAG 2021-2026, Pilier 2, Axe strategique 5: Promotion d'une education de qualite et de l'EFTP",
+        "part_personnel_etat": "Plus de 57% du personnel de l'Etat"
+      }
+    },
+    {
+      "code": "MS",
+      "code_budget": "019",
+      "nom_complet": "Ministere de la Sante",
+      "budget": {
+        "2025": {
+          "ae": 56525192483,
+          "cp": 150111467835
+        },
+        "2026": {
+          "ae": 94404672792,
+          "cp": 198054508220
+        },
+        "2027": {
+          "ae": 93392672792,
+          "cp": 231703973158
+        },
+        "2028": {
+          "ae": 94614851444,
+          "cp": 248460125959
+        }
+      },
+      "ressources": {
+        "interieures": 136243423405,
+        "exterieures": 61811084815,
+        "emprunts": 61811084815,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 46553020628,
+        "biens_services": 11057359720,
+        "transferts": 47359455080,
+        "investissements": 93084672792
+      },
+      "programmes": [
+        {
+          "code": "045",
+          "nom": "Pilotage et soutien aux services du MS",
+          "budget_2026": {
+            "ae": 1320000000,
+            "cp": 68917820207
+          },
+          "objectif": "Assurer le leadership, la disponibilite et la bonne gestion des ressources dans le secteur de la sante",
+          "actions": [
+            "Pilotage et coordination",
+            "Planification Programmation et Suivi-Evaluation",
+            "Gestion des ressources humaines, materielles et financieres",
+            "Formation continue et recherche en sante",
+            "Systemes d'informations et pre-archivage"
+          ]
+        },
+        {
+          "code": "046",
+          "nom": "Prevention et securite sanitaire",
+          "budget_2026": {
+            "ae": 16282000000,
+            "cp": 35779567806
+          },
+          "objectif": "Renforcer la promotion de la sante, la prevention des maladies et la securite sanitaire",
+          "actions": [
+            "Lutte contre les maladies transmissibles",
+            "Lutte contre les maladies non transmissibles",
+            "Sante de la mere, du nouveau-ne, de l'enfant et de l'adolescent",
+            "Nutrition",
+            "Promotion de la sante et hygiene"
+          ]
+        },
+        {
+          "code": "047",
+          "nom": "Offre et acces aux soins de sante",
+          "budget_2026": {
+            "ae": 76802672792,
+            "cp": 93357120207
+          },
+          "objectif": "Ameliorer l'offre et l'acces aux soins de sante de qualite",
+          "actions": [
+            "Soins de sante primaires",
+            "Medecine hospitaliere",
+            "Infrastructures et equipements sanitaires",
+            "Medicaments et produits de sante"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Proportion d'agents dont les actes de carriere sont a jour",
+          "valeur_2025": null,
+          "cible_2026": 80,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion de documents d'informations sanitaires disponibles sur le site web",
+          "valeur_2025": null,
+          "cible_2026": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion des grandes instances tenues a bonne date",
+          "valeur_2025": null,
+          "cible_2026": 90,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Centre Hospitalier International de Calavi (CHIC)",
+          "description": "Mise en service du Centre Hospitalier International de Calavi",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Construction de 5 hopitaux de 65 lits",
+          "description": "Construction et equipement de 5 hopitaux de 65 lits a Savalou, Dassa, Lokossa, Ouidah, Cotonou",
+          "statut": "En cours"
+        },
+        {
+          "nom": "CHU de psychiatrie d'Allada",
+          "description": "Demarrage de la construction du CHU de psychiatrie d'Allada",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Unite de medecine nucleaire au CHIC",
+          "description": "Conception, construction et equipement d'une Unite de medecine nucleaire au CHIC",
+          "statut": "Planifie"
+        },
+        {
+          "nom": "Rehabilitation du CNHU et des CHU",
+          "description": "Construction/rehabilitation du CNHU, du CHU-MEL, des CHUD Borgou et Oueme",
+          "statut": "En cours"
+        }
+      ],
+      "effectifs": {
+        "2025": 19552,
+        "2026": 19598,
+        "2027": 19705,
+        "2028": 19813
+      }
+    },
+    {
+      "code": "MEEM",
+      "nom_complet": "Ministere de l'Energie, de l'Eau et des Mines",
+      "code_budgetaire": "038",
+      "budget": {
+        "2025": {
+          "ae": 437013639649,
+          "cp": 203146170526
+        },
+        "2026": {
+          "ae": 167519362849,
+          "cp": 175273537207
+        },
+        "2027": {
+          "ae": 164188432924,
+          "cp": 170354350265
+        },
+        "2028": {
+          "ae": 123350394098,
+          "cp": 128301679531
+        }
+      },
+      "ressources": {
+        "interieures_2026": 97906359061,
+        "exterieures_2026": 77367178146,
+        "emprunts_2026": 60237477547,
+        "dons_2026": 17129700599,
+        "contributions_budgetaires_2026": 97906359061
+      },
+      "depenses_par_nature_2026": {
+        "personnel": 1708810425,
+        "biens_services": 2141294000,
+        "transferts_courants": 110000000,
+        "investissements": 171313432782,
+        "investissement_etat": 14531050031,
+        "transferts_capital": 156782382751
+      },
+      "programmes": [
+        {
+          "code": "113",
+          "nom": "Pilotage et soutien aux services du MEEM",
+          "budget_2026": 0,
+          "objectif": "Contribuer a l'amelioration des performances des secteurs de l'Energie, de l'Eau et des Mines",
+          "actions": [
+            "Pilotage et coordination",
+            "Planification, programmation et suivi-evaluation",
+            "Gestion des ressources humaines, materielles et financieres du Ministere",
+            "Information et archives"
+          ],
+          "responsable": "Afia Marcelle MADINDE OKE"
+        },
+        {
+          "code": "098",
+          "nom": "Energie",
+          "budget_2026": 0,
+          "objectif": "Assurer l'offre des services energetiques de qualite, en quantite suffisante et en toute securite",
+          "actions": [
+            "Renforcement des capacites nationales de production d'energie electrique",
+            "Acceleration de l'acces a l'electricite en milieu periurbain et rural",
+            "Renforcement de la maitrise de l'energie et la securite electrique",
+            "Promotion des sources alternatives de cuisson propre"
+          ]
+        },
+        {
+          "code": "077",
+          "nom": "Eau",
+          "budget_2026": 0,
+          "objectif": "Assurer equitablement l'acces a l'eau potable et la valorisation de l'eau, des terres et des ressources connexes",
+          "actions": [
+            "Amelioration du cadre de gestion pour une bonne gouvernance de l'eau",
+            "Amelioration de l'acces universel, equitable et durable a l'eau potable",
+            "Amelioration de la disponibilite de l'eau en quantite et en qualite",
+            "Developpement des outils pour la gestion integree des ressources en eau"
+          ]
+        },
+        {
+          "code": "078",
+          "nom": "Mines",
+          "budget_2026": 0,
+          "objectif": "Renforcer la contribution reelle et durable du secteur des Mines et Hydrocarbures a la croissance economique",
+          "actions": [
+            "Amelioration du cadre institutionnel et reglementaire du secteur",
+            "Acceleration des travaux de recherche minieres",
+            "Informatisation de la gestion des donnees geologiques et minieres",
+            "Amelioration de l'artisanat minier et la petite mine",
+            "Securisation et gestion rationnelle des sites miniers"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux d'Execution Financiere (TEF) base ordonnancement du PTA",
+          "valeur_reference": null,
+          "cible_2026": 80,
+          "cible_2028": 85,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'Execution Physique (TEP) du PTA",
+          "valeur_reference": null,
+          "cible_2026": 75,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'electrification national",
+          "valeur_reference": 34.14,
+          "cible_2026": null,
+          "cible_2028": null,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de couverture en milieu rural (eau)",
+          "valeur_reference": 79.4,
+          "cible_2026": null,
+          "cible_2028": null,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de desserte en eau potable en milieu urbain",
+          "valeur_reference": 74.05,
+          "cible_2026": null,
+          "cible_2028": null,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Renforcement des capacites de production d'energie electrique",
+          "budget": 0,
+          "description": "Augmentation des capacites nationales de production pour couvrir la demande"
+        },
+        {
+          "nom": "Programme National pour l'Acces Universel a l'Eau Potable en Milieu Rural",
+          "budget": 0,
+          "description": "Realisation d'ouvrages hydrauliques pour l'acces universel a l'eau potable"
+        },
+        {
+          "nom": "Projet de Valorisation des Energies Solaires (PROVES)",
+          "budget": 0,
+          "description": "Developpement des energies renouvelables"
+        },
+        {
+          "nom": "Habilitation des Acteurs du Secteur de l'Energie (MCA Benin 2)",
+          "budget": 0,
+          "description": "Consolidation des acquis de MCA Benin 2"
+        },
+        {
+          "nom": "Exportation des produits petroliers du Niger vers le Benin par Pipeline",
+          "budget": 0,
+          "description": "Capitalisation des acquis du projet d'exportation"
+        }
+      ],
+      "effectifs": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 0
+      },
+      "axes_strategiques": [
+        "Production de l'energie electrique",
+        "Developpement des energies renouvelables",
+        "Electrification et acces aux services energetiques modernes",
+        "Securite electrique et efficacite energetique",
+        "Promotion de la Gestion Integree des Ressources en Eau (GIRE)",
+        "Acces a l'eau potable a l'ensemble de la population rurale et urbaine",
+        "Developpement des capacites de production et de distribution de l'eau potable",
+        "Modernisation et developpement de l'exploitation responsable des ressources hydrologiques",
+        "Renforcement du cadre de gouvernance favorable au developpement du secteur minier"
+      ],
+      "mission": "Elaborer, mettre en oeuvre et assurer le suivi-evaluation de la politique du Gouvernement dans les domaines de l'energie, de l'eau, des mines et des hydrocarbures",
+      "statistiques_secteur": {
+        "taux_electrification_urbain": 59.9,
+        "taux_electrification_rural": 8.15,
+        "consommation_gaz_butane_kg_menage_an": 12.88,
+        "proportion_foyers_ameliores": 5.47,
+        "nombre_villages_equipes_aep_2023": 800,
+        "personnes_acces_eau_potable_rural_2023": 5000000
+      }
+    },
+    {
+      "code": "MAEP",
+      "nom_complet": "Ministere de l'Agriculture, de l'Elevage et de la Peche",
+      "code_budgetaire": "016",
+      "budget": {
+        "2025": {
+          "ae": 310148919900,
+          "cp": 147596010816
+        },
+        "2026": {
+          "ae": 285025158364,
+          "cp": 147457726457
+        },
+        "2027": {
+          "ae": 165453912994,
+          "cp": 156407053722
+        },
+        "2028": {
+          "ae": 129677510590,
+          "cp": 157060488694
+        }
+      },
+      "effectifs": {
+        "2025": 2081,
+        "2026": 2081,
+        "2027": 1917,
+        "2028": 1917
+      },
+      "effectifs_par_programme": {
+        "2026": {
+          "pilotage_soutien": 296,
+          "agriculture": 1594,
+          "elevage": 100,
+          "peche_aquaculture": 91
+        }
+      },
+      "ressources": {
+        "2026": {
+          "interieures": 96407726457,
+          "exterieures": 51050000000,
+          "emprunts": 45000000000,
+          "dons": 6050000000,
+          "contributions_budgetaires": 96407726457
+        }
+      },
+      "depenses_par_nature": {
+        "2026": {
+          "personnel": 7177551231,
+          "biens_services": 12556015500,
+          "transferts_courants": 39523587623,
+          "investissements": 88200572103,
+          "investissement_etat": 50117587729,
+          "transferts_capital": 38082984374
+        }
+      },
+      "programmes": [
+        {
+          "code": "035",
+          "nom": "Pilotage et soutien aux services du MAEP",
+          "budget_2026": {
+            "ae": 1500000000,
+            "cp": 11013649195
+          },
+          "depenses_detaillees_2026": {
+            "personnel": 2077266639,
+            "biens_services": 7045656985,
+            "transferts_courants": 595036999,
+            "investissement_etat": 841688572,
+            "transferts_capital": 454000000
+          },
+          "objectif_strategique": "Ameliorer les performances des structures chargees de l'Administration et de la gestion du secteur agricole",
+          "objectifs_specifiques": [
+            "Assurer le pilotage et la coordination des activites du MAEP",
+            "Ameliorer le processus de planification, de suivi et d'evaluation des structures du ministere",
+            "Garantir une meilleure gestion des ressources humaines, materielles et financieres du ministere",
+            "Renforcer la visibilite du ministere"
+          ],
+          "actions": [
+            {
+              "code": "035001",
+              "nom": "Pilotage et coordination",
+              "budget_2026": 2045754323
+            },
+            {
+              "code": "035002",
+              "nom": "Planification, programmation et suivi-evaluation",
+              "budget_2026": 2841249438
+            },
+            {
+              "code": "035003",
+              "nom": "Gestion des ressources humaines, materielles et financieres",
+              "budget_2026": 5735368807
+            },
+            {
+              "code": "035004",
+              "nom": "Information et archives",
+              "budget_2026": 391276627
+            }
+          ],
+          "responsable": "EDAH Justin",
+          "poste_responsable": "Directeur de la Planification, de l'Administration et des Finances"
+        },
+        {
+          "code": "036",
+          "nom": "Agriculture",
+          "budget_2026": {
+            "ae": 223491389531,
+            "cp": 110403000537
+          },
+          "depenses_detaillees_2026": {
+            "personnel": 4424232722,
+            "biens_services": 4529844515,
+            "transferts_courants": 37828550624,
+            "investissement_etat": 39134517610,
+            "transferts_capital": 24485855066
+          },
+          "objectif_strategique": "Ameliorer la contribution de l'agriculture au developpement socio-economique national",
+          "objectifs_specifiques": [
+            "Ameliorer la productivite et la production des produits vegetaux des filieres agricoles prioritaires",
+            "Assurer la promotion et la structuration equitable des Chaines de Valeur Ajoutee des produits vegetaux des filieres prioritaires",
+            "Faciliter la mobilisation de ressources necessaires a l'investissement prive securise dans le secteur agricole",
+            "Ameliorer l'acces aux amenagements hydro-agricoles et aux infrastructures de desenclavements"
+          ],
+          "actions": [
+            {
+              "code": "036001",
+              "nom": "Appui a la production vegetale et au renforcement de la resilience des exploitations agricoles",
+              "budget_2026": 62542892044
+            },
+            {
+              "code": "036002",
+              "nom": "Amenagements hydro-agricoles et infrastructures de desenclavements",
+              "budget_2026": 13281214413
+            },
+            {
+              "code": "036003",
+              "nom": "Renforcement des infrastructures marchandes et developpement de service",
+              "budget_2026": 26627179263
+            },
+            {
+              "code": "036004",
+              "nom": "Renforcement du financement agricole et des mecanismes assurantiels",
+              "budget_2026": 7951714817
+            }
+          ],
+          "responsable": "ZOGLOBOSSOU Justin Roland",
+          "poste_responsable": "Directeur"
+        },
+        {
+          "code": "037",
+          "nom": "Elevage",
+          "budget_2026": {
+            "ae": 45418336439,
+            "cp": 18252421261
+          },
+          "depenses_detaillees_2026": {
+            "personnel": 381789691,
+            "biens_services": 457370000,
+            "transferts_courants": 1050000000,
+            "investissement_etat": 6430132262,
+            "transferts_capital": 9933129308
+          },
+          "objectif_strategique": "Ameliorer les performances des structures chargees de l'Administration et de la gestion du secteur agricole",
+          "objectifs_specifiques": [
+            "Ameliorer la productivite et la production des filieres animales",
+            "Contribuer a la promotion et a la structuration equitable des chaines de valeurs ajoutees des produits animaux"
+          ],
+          "actions": [
+            {
+              "code": "037001",
+              "nom": "Appui a la production et a la sante animale",
+              "budget_2026": 5314279241
+            },
+            {
+              "code": "037002",
+              "nom": "Appui aux amenagements pastoraux (aires de paturage, parcelles fourrageres, couloirs de transhumance, poste de controle)",
+              "budget_2026": 7255337262
+            },
+            {
+              "code": "037003",
+              "nom": "Developpement des infrastructures pour la valorisation des produits d'elevage et l'acces au marche",
+              "budget_2026": 5682804758
+            }
+          ],
+          "responsable": "Directeur de l'Elevage"
+        },
+        {
+          "code": "038",
+          "nom": "Peche et aquaculture",
+          "budget_2026": {
+            "ae": 14615432394,
+            "cp": 7788655464
+          },
+          "depenses_detaillees_2026": {
+            "personnel": 294262179,
+            "biens_services": 523144000,
+            "transferts_courants": 50000000,
+            "investissement_etat": 3711249285,
+            "transferts_capital": 3210000000
+          },
+          "objectif_strategique": "Ameliorer la contribution de la production halieutique au developpement socio-economique national",
+          "objectifs_specifiques": [
+            "Ameliorer la productivite et la production des filieres de la peche et de l'aquaculture",
+            "Assurer le renforcement de la resilience face aux changements climatiques et amelioration de la sante des populations vulnerables",
+            "Assurer la promotion et la structuration equitable des Chaines de Valeur Ajoutee des produits halieutiques et acces aux marches"
+          ],
+          "actions": [
+            {
+              "code": "038001",
+              "nom": "Appui a la production halieutique",
+              "budget_2026": 7590208798
+            },
+            {
+              "code": "038002",
+              "nom": "Gestion des ecosystemes aquatiques continentaux et marins",
+              "budget_2026": 174076666
+            },
+            {
+              "code": "038003",
+              "nom": "Developpement des infrastructures pour la valorisation des produits de peche et d'aquaculture et acces aux marches",
+              "budget_2026": 24370000
+            }
+          ],
+          "responsable": "BRITO Urbain T. A. S.",
+          "poste_responsable": "Directeur de la Production Halieutique"
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "programme": "035 - Pilotage et soutien",
+          "nom": "Proportion de gestionnaires hommes ou femmes ayant recu a l'issue de l'evaluation de la lettre de mission au moins la mention bien",
+          "valeur_reference": 71.42,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "programme": "035 - Pilotage et soutien",
+          "nom": "Taux d'execution physique du PTA",
+          "valeur_reference": 49.45,
+          "cible_2026": 75,
+          "cible_2027": 75,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "programme": "035 - Pilotage et soutien",
+          "nom": "Taux de mise en oeuvre des recommandations des revues annuelles du PTA",
+          "valeur_reference": 60.89,
+          "cible_2026": 78,
+          "cible_2027": 80,
+          "cible_2028": 85,
+          "unite": "%"
+        },
+        {
+          "programme": "035 - Pilotage et soutien",
+          "nom": "Taux d'execution du budget du ministere (base ordonnancement et nouvelle dotation)",
+          "valeur_reference": 63.22,
+          "cible_2026": 75,
+          "cible_2027": 80,
+          "cible_2028": 85,
+          "unite": "%"
+        },
+        {
+          "programme": "035 - Pilotage et soutien",
+          "nom": "Taux de pre-archivage",
+          "valeur_reference": 32.95,
+          "cible_2026": 38,
+          "cible_2027": 40,
+          "cible_2028": 40,
+          "unite": "%"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Taux d'accroissement des rendements de Coton des femmes et des hommes",
+          "valeur_reference": 2.54,
+          "cible_2026": 2,
+          "cible_2027": 2,
+          "cible_2028": 2.2,
+          "unite": "%"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Taux de couverture des besoins alimentaires de la population par la production vegetale nationale",
+          "valeur_reference": 135.12,
+          "cible_2026": 135,
+          "cible_2027": 140,
+          "cible_2028": 145,
+          "unite": "%"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Taux d'accroissement du rendement de l'anacarde des femmes et des hommes",
+          "valeur_reference": null,
+          "cible_2026": 5.5,
+          "cible_2027": 3,
+          "cible_2028": 3,
+          "unite": "%"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Taux d'accroissement du rendement de l'ananas des femmes et des hommes",
+          "valeur_reference": 1.53,
+          "cible_2026": 4.95,
+          "cible_2027": 5,
+          "cible_2028": 5.05,
+          "unite": "%"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Taux de conformite aux normes des produits d'origine vegetale des hommes et des femmes",
+          "valeur_reference": 90,
+          "cible_2026": 98,
+          "cible_2027": 98,
+          "cible_2028": 98,
+          "unite": "%"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Volume des financements induits a travers les actions du FNDA et de FiAgri",
+          "valeur_reference": 93486265658,
+          "cible_2026": 107509205506,
+          "cible_2027": 123635586332,
+          "cible_2028": 139635586332,
+          "unite": "FCFA"
+        },
+        {
+          "programme": "036 - Agriculture",
+          "nom": "Taux d'accroissement des superficies amenagees",
+          "valeur_reference": 7,
+          "cible_2026": 10,
+          "cible_2027": 12,
+          "cible_2028": 14,
+          "unite": "%"
+        },
+        {
+          "programme": "037 - Elevage",
+          "nom": "Taux d'accroissement de production brutes de viande des unites appartenant aux hommes et aux femmes",
+          "valeur_reference": 11.04,
+          "cible_2026": 15,
+          "cible_2027": 25,
+          "cible_2028": 30,
+          "unite": "%"
+        },
+        {
+          "programme": "037 - Elevage",
+          "nom": "Taux de conformite aux normes des produits d'origine animales",
+          "valeur_reference": 50.94,
+          "cible_2026": 69.77,
+          "cible_2027": 79.88,
+          "cible_2028": 74.83,
+          "unite": "%"
+        },
+        {
+          "programme": "038 - Peche et aquaculture",
+          "nom": "Taux d'accroissement de la production des Tilapias des unites d'elevage des femmes et des hommes",
+          "valeur_reference": 5.8,
+          "cible_2026": 6.5,
+          "cible_2027": 6.7,
+          "cible_2028": 7,
+          "unite": "%"
+        },
+        {
+          "programme": "038 - Peche et aquaculture",
+          "nom": "Taux d'accroissement de la production de clarias des unites d'elevage des femmes et des hommes",
+          "valeur_reference": -15.5,
+          "cible_2026": 10,
+          "cible_2027": 15,
+          "cible_2028": 15,
+          "unite": "%"
+        },
+        {
+          "programme": "038 - Peche et aquaculture",
+          "nom": "Taux de reduction des engins de peche prohibes saisis",
+          "valeur_reference": 42,
+          "cible_2026": 45,
+          "cible_2027": 48,
+          "cible_2028": null,
+          "unite": "%"
+        },
+        {
+          "programme": "038 - Peche et aquaculture",
+          "nom": "Taux de conformite aux normes des produits halieutiques des femmes et des hommes",
+          "valeur_reference": 88.89,
+          "cible_2026": 99,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "programme": "038 - Peche et aquaculture",
+          "nom": "Taux de couverture des besoins en infrastructures des produits halieutiques",
+          "valeur_reference": null,
+          "cible_2026": 28,
+          "cible_2027": 30,
+          "cible_2028": 35,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Programme National de Developpement de la Mecanisation Agricole (PNDMA)",
+          "description": "Promotion de la mecanisation des activites agricoles",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'Appui au Developpement Agricole et a l'Acces au Marche (PADAAM)",
+          "description": "Developpement agricole et acces au marche",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Programme National de Developpement de la Filiere Palmier a huile (PNDF-PH)",
+          "description": "Developpement de la filiere palmier a huile",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Mise en oeuvre du Programme de Developpement de l'irrigation (PND-Irr)",
+          "description": "Developpement de l'irrigation agricole",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'Appui a la Competitivite des Filieres et a la Diversification des Exportations (PACOFIDE)",
+          "description": "Competitivite des filieres et diversification des exportations",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'Appui au Developpement du Maraichage (PADMAR)",
+          "description": "Developpement du maraichage",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet de Developpement de la Filiere Manioc",
+          "description": "Developpement de la filiere manioc",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Programme National de Developpement de la Filiere Ananas",
+          "description": "Developpement de la filiere ananas",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet de Developpement des Infrastructures Agricoles et de Desenclavement dans la Basse et Moyenne Vallee de l'Oueme (PDIAD BMVO)",
+          "description": "Infrastructures agricoles et desenclavement BMVO - Unite de gestion installee",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'Urgence pour le Renforcement de la Resilience des Acteurs du Secteur Agricole",
+          "description": "Renforcement de la resilience des acteurs agricoles",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Programme National de Developpement de la Filiere Soja",
+          "description": "Developpement de la filiere soja",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'Amenagement Hydro-Agricole et d'Adaptation aux Changements Climatiques dans la Basse Vallee du Fleuve Mono",
+          "description": "Amenagement hydro-agricole et adaptation climatique",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet de Promotion du Financement Agricole (ProFiNA)",
+          "description": "Promotion du financement agricole",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'appui a la Transition Agroecologique dans les Zones Cotonnieres du Benin phase 2 (TAZCO 2)",
+          "description": "Transition agroecologique zones cotonnieres",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Programme National de Developpement des Plantations et Grandes Cultures",
+          "description": "Developpement des plantations et grandes cultures",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Programme National de Developpement de la Filiere de l'Arboriculture Fruitiere",
+          "description": "Developpement de l'arboriculture fruitiere",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Programme National de Developpement de la Filiere Karite",
+          "description": "Developpement de la filiere karite",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet Regional d'Integration des Marches Agricoles (PRIMA)",
+          "description": "Integration regionale des marches agricoles",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet de Developpement des Services Agricoles (PDSA)",
+          "description": "Developpement des services agricoles",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet de Developpement Integre des Chaines de Valeurs Agricoles (PDI-CVA)",
+          "description": "Developpement integre des chaines de valeurs",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet de Developpement des Chaines de Valeur des Racines et Tubercules (PDCV-RT)",
+          "description": "Developpement des chaines de valeur racines et tubercules - Unite de gestion installee",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet Integre de Renforcement de la Resilience climatique des Communes vulnerables et Frontalieres Benin-Nigeria (PIRRCF)",
+          "description": "Resilience climatique communes frontalieres",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "Projet d'Appui au Developpement des Investissements Agricoles Productifs (PADIAP)",
+          "description": "Investissements agricoles productifs",
+          "programme": "Agriculture"
+        },
+        {
+          "nom": "SyMESAN - Systeme Moderne d'Enquetes sur les Statistiques Agricoles et Nutritionnelles",
+          "description": "Modernisation du systeme statistique agricole",
+          "programme": "Pilotage et soutien"
+        },
+        {
+          "nom": "Projet de Vulgarisation de l'Aquaculture Continentale (ProVAC)",
+          "description": "Vulgarisation de l'aquaculture continentale",
+          "programme": "Peche et aquaculture"
+        },
+        {
+          "nom": "Projet de Promotion de l'Aquaculture Durable et de Competitivite des Chaines de Valeurs de la Peche (PROMAC)",
+          "description": "Promotion de l'aquaculture durable et competitivite peche",
+          "programme": "Peche et aquaculture"
+        },
+        {
+          "nom": "Programme National de Developpement de la filiere Aquaculture (PNDF Aqua)",
+          "description": "Developpement de la filiere aquaculture",
+          "programme": "Peche et aquaculture"
+        }
+      ],
+      "structures_operatrices": {
+        "agriculture": [
+          "ATDA Vallee du Niger - Agence Territoriale de Developpement Agricole (pole 1: Malanville, Karimama)",
+          "ATDA Alibori Sud-Borgou Nord-2KP",
+          "ATDA Abomey",
+          "ATDA Abomey-Calavi",
+          "ATDA Kandi",
+          "ATDA Natitingou",
+          "ATDA Parakou",
+          "ATDA Pobe",
+          "INRAB - Institut National des Recherches Agricoles du Benin",
+          "SONAMA - Societe Nationale de la Mecanisation Agricole",
+          "SoBAA - Societe Beninoise des Amenagements Agricoles",
+          "SODESEP - Societe Beninoise de Developpement des Semences et Plants",
+          "FNDA - Fonds National de Developpement Agricole",
+          "CNA - Chambre Nationale d'Agriculture",
+          "ABSSA - Agence Beninoise de la Securite Sanitaire des Aliments"
+        ],
+        "elevage": [
+          "Agence de Developpement de l'Elevage des Ruminants au Benin",
+          "Centre National des Produits Biologiques a usage Veterinaire",
+          "Direction de l'Elevage",
+          "Societe de Developpement des Fermes Avicoles"
+        ],
+        "peche": [
+          "Direction de la Production Halieutique"
+        ]
+      },
+      "mission": "Conception, coordination, mise en oeuvre et suivi-evaluation de la politique de l'Etat en matiere d'amelioration de la production, des revenus des producteurs des secteurs de l'Agriculture, de l'Elevage et de la Peche",
+      "vision": "Un secteur agricole beninois dynamique a l'horizon 2025, competitif, attractif, resilient aux changements climatiques et createur de richesses, repondant de facon equitable aux besoins de securite alimentaire et nutritionnelle de la population beninoise",
+      "axes_strategiques": [
+        "Amelioration de la productivite et de la production des produits vegetaux, animaux et halieutiques des filieres agricoles prioritaires",
+        "Promotion et structuration equitable des chaines de valeurs ajoutees (production, transformation, normalisation, standardisation et labellisation)",
+        "Renforcement de la resilience des exploitations agricoles face aux changements climatiques et amelioration de la securite alimentaire et nutritionnelle des populations vulnerables",
+        "Amelioration equitable de la gouvernance du secteur agricole et de la securite alimentaire et nutritionnelle",
+        "Mise en place de mecanismes de financements et d'assurance adaptes et accessibles aux differents types d'exploitations agricoles"
+      ],
+      "defis_majeurs": [
+        "Couverture des besoins alimentaires et nutritionnels et sauvegarde des moyens d'existence pour les populations",
+        "Accroissement des revenus pour les hommes et les femmes",
+        "Amelioration de l'attractivite de l'activite agricole et du milieu rural",
+        "Adoption par les agriculteurs, eleveurs, pecheurs et pisciculteurs des innovations pertinentes conduisant a attenuer l'empreinte carbone de l'agriculture"
+      ],
+      "politiques_publiques": [
+        "Plan Strategique de Developpement du Secteur Agricole (PSDSA) - adopte en Conseil des Ministres le 02 novembre 2017",
+        "Plan National d'Investissements Agricoles et de Securite Alimentaire et Nutritionnelle (PNIASAN) 2022-2025 - adopte le 03 avril 2024",
+        "Loi N2022-14 du 19 juillet 2022 portant orientation agricole, securite alimentaire et nutritionnelle",
+        "Strategie Nationale Genre du Secteur Agricole (SNGSA)",
+        "Programme d'Actions du Gouvernement (PAG) 2021-2026"
+      ],
+      "statistiques_secteur": {
+        "contribution_elevage_pib_agricole": 12.8,
+        "taux_insecurite_alimentaire_rural_modere": 12,
+        "taux_insecurite_alimentaire_rural_severe": 1,
+        "taux_insecurite_alimentaire_urbain_modere": 7,
+        "proportion_femmes_acces_services_financiers": 37.35,
+        "production_halieutique_2020_tonnes": 83417,
+        "couverture_besoins_halieutiques_pourcent": 26.69,
+        "consommation_poisson_par_habitant_kg_an": 6.41,
+        "norme_fao_consommation_poisson_kg_an": 12
+      },
+      "filieres_promues": [
+        "Mais",
+        "Riz",
+        "Manioc",
+        "Igname",
+        "Coton",
+        "Ananas",
+        "Palmier a huile",
+        "Anacarde",
+        "Soja",
+        "Karite",
+        "Arboriculture fruitiere",
+        "Tilapia",
+        "Clarias"
+      ],
+      "contexte_2026": {
+        "nouveaux_projets_en_formulation": [
+          "Projet de developpement des aquapoles",
+          "Projet d'amelioration de la productivite des animaux de production",
+          "Projet de productivite et de securite en peche maritime"
+        ],
+        "projets_baf_en_cours": [
+          "Appui aux filieres du mais",
+          "Appui a la filiere volaille",
+          "Appui a la filiere riz"
+        ],
+        "societes_operationnalisees": [
+          "Societe Beninoise des Amenagements Agricoles (SoBAA)",
+          "Societe de Developpement des Semences Vegetales et Plants (SODESEP)"
+        ]
+      }
+    },
+    {
+      "code": "MDN",
+      "nom_complet": "Ministere Delegue aupres du President de la Republique, charge de la Defense Nationale",
+      "code_budgetaire": "030",
+      "budget": {
+        "2025": {
+          "ae": 21737228213,
+          "cp": 118130733778
+        },
+        "2026": {
+          "ae": 20121389091,
+          "cp": 104633063784
+        },
+        "2027": {
+          "ae": 0,
+          "cp": 107347059917
+        },
+        "2028": {
+          "ae": 0,
+          "cp": 111927971456
+        }
+      },
+      "ressources": {
+        "interieures_2026": 104633063784,
+        "exterieures_2026": 0,
+        "emprunts_2026": 0,
+        "dons_2026": 0,
+        "contributions_budgetaires_2026": 104633063784
+      },
+      "depenses_par_nature_2026": {
+        "personnel": 63276098421,
+        "biens_services": 20669184500,
+        "transferts_courants": 1313199500,
+        "investissements": 19374581363,
+        "investissement_etat": 19374581363,
+        "transferts_capital": 0
+      },
+      "programmes": [
+        {
+          "code": "048",
+          "nom": "Pilotage et soutien aux services du MDN",
+          "budget_2026": 21970097363,
+          "objectif": "Ameliorer les performances des structures du Ministere de la Defense Nationale",
+          "actions": [
+            "Pilotage et coordination du Ministere",
+            "Management et developpement du secteur",
+            "Information et archives sur l'action du Ministere",
+            "Cooperation et renforcement des relations Armees-Nation"
+          ],
+          "responsable": "Gbemagnidan Gregoire GOHOUNTI",
+          "depenses_2026": {
+            "personnel": 500000000,
+            "biens_services": 1853848500,
+            "transferts": 241667500,
+            "investissements": 19374581363
+          }
+        },
+        {
+          "code": "049",
+          "nom": "Protection du territoire national",
+          "budget_2026": 82662966421,
+          "objectif": "Ameliorer la couverture securitaire de l'espace national et preserver l'integrite du territoire",
+          "actions": [
+            "Recrutement, formation et emploi des personnels des Forces armees beninoises (Fab)",
+            "Securisation du territoire national",
+            "Coordination et controle des Forces armees beninoises",
+            "Organisation des soins de sante"
+          ],
+          "responsable": "Intendant Militaire de 1ere Classe DOSSOU-YOVO Koffi Herve Bertrand",
+          "depenses_2026": {
+            "personnel": 62776098421,
+            "biens_services": 18815336000,
+            "transferts": 1071532000,
+            "investissements": 0
+          }
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Niveau de performance globale du MDN",
+          "valeur_reference": 90,
+          "cible_2026": 90,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de couverture des besoins en infrastructures",
+          "valeur_reference": 65,
+          "cible_2026": 70,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de couverture des besoins en equipements",
+          "valeur_reference": 80,
+          "cible_2026": 90,
+          "cible_2028": 90,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion des documents PPBS realises et diffuses dans les delais",
+          "valeur_reference": 100,
+          "cible_2026": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "nom": "Nombre de personnels sensibilises lors des activites sensibles genre",
+          "valeur_reference": 1500,
+          "cible_2026": 2000,
+          "cible_2028": 4000,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Nombre de personnels sensibilises lors des activites de sauvegarde de l'environnement",
+          "valeur_reference": 1500,
+          "cible_2026": 2000,
+          "cible_2028": 4000,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Taux d'accords de cooperation militaire actif",
+          "valeur_reference": 80,
+          "cible_2026": 80,
+          "cible_2028": 80,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Nombre de pays et organisations internationales avec lesquels le MDN entretien des relations de cooperation",
+          "valeur_reference": 35,
+          "cible_2026": 39,
+          "cible_2028": 39,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Nombre d'actions civilo-militaires effectuees",
+          "valeur_reference": 7,
+          "cible_2026": 7,
+          "cible_2028": 7,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Taux de satisfaction des personnels du MDN par rapport a l'acces a l'information automatisee",
+          "valeur_reference": 70,
+          "cible_2026": 80,
+          "cible_2028": 90,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de satisfaction des besoins en ressources humaines",
+          "valeur_reference": 85,
+          "cible_2026": 85,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "nom": "Capacite operationnelle des Fab",
+          "valeur_reference": 85,
+          "cible_2026": 85,
+          "cible_2028": 60,
+          "unite": "%"
+        },
+        {
+          "nom": "Disponibilite technique operationnelle des materiels (DTO)",
+          "valeur_reference": 57.5,
+          "cible_2026": 75,
+          "cible_2028": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de satisfaction des besoins materielles et financieres",
+          "valeur_reference": 60,
+          "cible_2026": 75,
+          "cible_2028": 65,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de prise en charge sanitaire des militaires",
+          "valeur_reference": 85,
+          "cible_2026": 85,
+          "cible_2028": 85,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Modernisation des Forces Armees Beninoises",
+          "budget": 19374581363,
+          "description": "Acquisition d'equipements, rehabilitation et construction d'infrastructures militaires repondant aux normes de securite et de protection du personnel"
+        },
+        {
+          "nom": "Renforcement de la lutte anti-terroriste",
+          "budget": 0,
+          "description": "Renforcement des capacites operationnelles dans les zones frontalieres face a la montee de l'insecurite sous-regionale"
+        },
+        {
+          "nom": "Developpement de la recherche et innovation technologique",
+          "budget": 0,
+          "description": "Developpement de la recherche et de l'innovation technologique au sein des FAB"
+        },
+        {
+          "nom": "Constitution des reserves strategiques et operationnelles",
+          "budget": 0,
+          "description": "Constitution progressive de reserves pour satisfaire les besoins operationnels urgents"
+        }
+      ],
+      "effectifs": {
+        "2025": 68,
+        "2026": 66,
+        "2027": 66,
+        "2028": 66
+      },
+      "axes_strategiques": [
+        "Pilotage et soutien aux services",
+        "Protection du territoire national",
+        "Optimisation du fonctionnement de l'administration de la Defense",
+        "Amelioration de la gestion des ressources du Ministere",
+        "Renforcement du capital physique des FAB",
+        "Modernisation des conditions de vie et de travail"
+      ],
+      "mission": "Proposer a l'adoption du Conseil National de Defense et de Securite, la politique de l'Etat en matiere de defense nationale et en assurer la mise en oeuvre et le suivi-evaluation",
+      "vision": "Les Forces armees beninoises sont, a l'horizon 2026, une armee republicaine au service de la Nation, moderne, polyvalente et ouverte sur le monde, en mesure de contribuer au developpement harmonieux et durable de l'espace national, ainsi qu'a la paix et a la securite internationales",
+      "structures_principales": [
+        "Etat-Major General",
+        "Etat-major de l'Armee de Terre",
+        "Etat-major de l'Armee de l'Air",
+        "Etat-major de la Marine Nationale",
+        "Etat Major de la Garde Nationale",
+        "Direction Centrale du Service du Commissariat des Armees",
+        "Direction Centrale du service de sante des armees",
+        "Direction centrale du genie des armees",
+        "Direction du materiel des armees",
+        "Direction de l'organisation et du personnel des armees",
+        "Direction des ecoles et sports",
+        "Direction de la Cooperation Militaire et des Operations de Maintien de la Paix",
+        "Direction de la Participation des Armees au Developpement et aux Taches d'Interet Public"
+      ],
+      "note_effectifs": "Les effectifs indiques concernent uniquement le personnel civil administratif du Programme 1 (Pilotage et soutien). Les effectifs militaires des Forces Armees Beninoises ne sont pas publies dans ce document pour des raisons de securite nationale.",
+      "note_budget": "Pour les annees 2027 et 2028, les Autorisations d'Engagement (AE) sont affichees a 0 dans le document source car seuls les investissements en cours (2025-2026) ont des AE programmees. Les Credits de Paiement (CP) couvrent l'ensemble des depenses y compris le personnel, les biens et services et les transferts."
+    },
+    {
+      "code": "MISP",
+      "nom_complet": "Ministere de l'Interieur et de la Securite Publique",
+      "budget": {
+        "2025": {
+          "ae": 9300000000,
+          "cp": 75842122780
+        },
+        "2026": {
+          "ae": 10050000000,
+          "cp": 90658880376
+        },
+        "2027": {
+          "ae": 12550000000,
+          "cp": 101309449373
+        },
+        "2028": {
+          "ae": 13750000000,
+          "cp": 101745743881
+        }
+      },
+      "ressources": {
+        "interieures": 79919465191,
+        "exterieures": 10739415185,
+        "emprunts": 10739415185,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 59409945191,
+        "biens_services": 8720135000,
+        "transferts": 1739385000,
+        "investissements": 20789415185
+      },
+      "programmes": [
+        {
+          "code": "080",
+          "nom": "Pilotage et soutien aux services du MISP",
+          "budget_2026": 4500000000,
+          "objectif": "Renforcer les capacites institutionnelles et organisationnelles du MISP",
+          "actions": [
+            "Pilotage et coordination",
+            "Planification, programmation et suivi-evaluation",
+            "Gestion des ressources humaines, materielles et financieres",
+            "Developpement du systeme d'information et d'archivage"
+          ]
+        },
+        {
+          "code": "081",
+          "nom": "Securite publique",
+          "budget_2026": 65000000000,
+          "objectif": "Renforcer la production de la securite interieure et assurer la quietude des populations",
+          "actions": [
+            "Modernisation du dispositif securitaire",
+            "Prevention des menaces a la securite interieure",
+            "Implication des acteurs a la production de la securite"
+          ]
+        },
+        {
+          "code": "082",
+          "nom": "Protection civile",
+          "budget_2026": 5000000000,
+          "objectif": "Reduire de maniere substantielle les pertes et risques lies aux sinistres et catastrophes",
+          "actions": [
+            "Renforcement des capacites de prevention des risques",
+            "Investissement dans la reduction des catastrophes",
+            "Construction et equipement des infrastructures de secours"
+          ]
+        },
+        {
+          "code": "083",
+          "nom": "Affaires interieures",
+          "budget_2026": 8000000000,
+          "objectif": "Renforcer l'etat civil et le controle des associations, partis politiques, confessions religieuses et ONG",
+          "actions": [
+            "Modernisation de l'etat civil",
+            "Prevention et gestion des conflits sociaux",
+            "Controle des partis politiques et associations"
+          ]
+        },
+        {
+          "code": "084",
+          "nom": "Gestion integree des espaces frontaliers",
+          "budget_2026": 8158880376,
+          "objectif": "Renforcer la souverainete nationale dans les zones frontalieres",
+          "actions": [
+            "Demarcation et delimitation des frontieres",
+            "Prevention et gestion des differends frontaliers",
+            "Amenagement et developpement des espaces frontaliers"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de criminalite",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion d'enfants de moins de 5 ans enregistres a l'etat civil",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Pertes economiques dues aux catastrophes par rapport au PIB",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet de construction et equipement des infrastructures de secours",
+          "budget": 5000000000,
+          "description": "Construction et equipement des centres de secours et de protection civile"
+        },
+        {
+          "nom": "Modernisation du systeme securitaire",
+          "budget": 10000000000,
+          "description": "Modernisation des equipements et infrastructures de securite"
+        }
+      ],
+      "effectifs": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 0
+      }
+    },
+    {
+      "code": "020",
+      "nom_complet": "Ministere de l'Enseignement Superieur et de la Recherche Scientifique",
+      "acronyme": "MESRS",
+      "mission": "Conception, suivi, evaluation et mise en oeuvre de la politique generale de l'Etat en matiere d'enseignement superieur, de recherche scientifique et d'innovation",
+      "budget": {
+        "2025": {
+          "ae": 68832842374,
+          "cp": 93713951531
+        },
+        "2026": {
+          "ae": 70784286304,
+          "cp": 88461906530
+        },
+        "2027": {
+          "ae": 52558715355,
+          "cp": 94032806943
+        },
+        "2028": {
+          "ae": 33992541268,
+          "cp": 111110096854
+        }
+      },
+      "ressources": {
+        "2025": {
+          "interieures": 82459951531,
+          "exterieures": {
+            "total": 11254000000,
+            "emprunts": 11254000000,
+            "dons": 0
+          }
+        },
+        "2026": {
+          "interieures": 88461906530,
+          "exterieures": {
+            "total": 0,
+            "emprunts": 0,
+            "dons": 0
+          }
+        },
+        "2027": {
+          "interieures": 94032806943,
+          "exterieures": {
+            "total": 0,
+            "emprunts": 0,
+            "dons": 0
+          }
+        },
+        "2028": {
+          "interieures": 111110096854,
+          "exterieures": {
+            "total": 0,
+            "emprunts": 0,
+            "dons": 0
+          }
+        }
+      },
+      "depenses_par_nature": {
+        "2025": {
+          "personnel": 39981787157,
+          "biens_services": 5131227057,
+          "transferts_courants": 22872565943,
+          "investissements": 25728371374
+        },
+        "2026": {
+          "personnel": 42232542581,
+          "biens_services": 5164227057,
+          "transferts_courants": 22839565943,
+          "investissements": 18225570949
+        },
+        "2027": {
+          "personnel": 47462839855,
+          "biens_services": 5386993000,
+          "transferts_courants": 22616800001,
+          "investissements": 18566174087
+        },
+        "2028": {
+          "personnel": 49113762585,
+          "biens_services": 5386993000,
+          "transferts_courants": 22616800001,
+          "investissements": 33992541268
+        }
+      },
+      "programmes": [
+        {
+          "code": "054",
+          "nom": "Pilotage et soutien aux services du MESRS",
+          "objectif": "Ameliorer la gouvernance et le pilotage de l'administration de l'enseignement superieur et de la recherche scientifique",
+          "responsable": "Narcisse Akambi AGANI YAI",
+          "poste_responsable": "Directeur de la Planification, de l'Administration et des Finances",
+          "budget_2026": {
+            "total": 5902520012,
+            "personnel": 1503283624,
+            "biens_services": 3751670445,
+            "transferts": 647565943
+          },
+          "actions": [
+            "Pilotage et coordination du MESRS",
+            "Communication, information et archives",
+            "Planification, programmation, suivi-evaluation et gestion des ressources"
+          ]
+        },
+        {
+          "code": "055",
+          "nom": "Enseignement Superieur",
+          "objectif": "Ameliorer la qualite et l'efficacite externe de l'enseignement superieur",
+          "responsable": "Prof Issaka Youssao Abdou Karim",
+          "poste_responsable": "Directeur General de l'Enseignement Superieur",
+          "actions": [
+            "Personnel enseignant, technique et de soutien",
+            "Adequation formation-emploi",
+            "Infrastructures pedagogiques et administratives"
+          ],
+          "universites": [
+            "Universite d'Abomey-Calavi (UAC)",
+            "Universite de Parakou (UP)",
+            "Universite Nationale d'Agriculture (UNA)",
+            "Universite Nationale des Sciences Techniques, Ingenierie et Mathematique (UNSTIM)"
+          ]
+        },
+        {
+          "code": "056",
+          "nom": "Recherche scientifique et innovation",
+          "objectif": "Accroitre l'utilite et la visibilite de la recherche et de l'innovation technologique",
+          "actions": [
+            "Developpement des capacites du systeme de recherche scientifique et d'innovation",
+            "Developpement d'une strategie de diffusion des resultats de recherche",
+            "Valorisation des resultats de recherche et des savoirs endogenes"
+          ]
+        },
+        {
+          "code": "057",
+          "nom": "Vie de l'etudiant",
+          "objectif": "Ameliorer les oeuvres sociales et allocations universitaires",
+          "actions": [
+            "Ameliorer la gestion et le pilotage des oeuvres universitaires",
+            "Promouvoir la culture et le sport"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Ratio etudiants/enseignants",
+          "valeur_reference": 91,
+          "cible_2026": 79,
+          "cible_2027": 78,
+          "cible_2028": 78,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Taux de mise en oeuvre des recommandations des organes de controle",
+          "valeur_reference": 56.2,
+          "cible_2026": 68.75,
+          "cible_2027": 75.74,
+          "cible_2028": null,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion de dossiers traites",
+          "valeur_reference": 72.23,
+          "cible_2026": 74.74,
+          "cible_2027": 79.81,
+          "cible_2028": 84.89,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution financiere",
+          "valeur_reference": 84.76,
+          "cible_2026": 75.07,
+          "cible_2027": 84.61,
+          "cible_2028": 89.56,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution physique",
+          "valeur_reference": 94.3,
+          "cible_2026": 80.67,
+          "cible_2027": 85.39,
+          "cible_2028": 92.55,
+          "unite": "%"
+        },
+        {
+          "nom": "Nombre de visiteurs du site web du MESRS",
+          "valeur_reference": 23887,
+          "cible_2026": 10176,
+          "cible_2027": 12360,
+          "cible_2028": 14544,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Taux de diplomes dans les filieres professionnelles",
+          "valeur_reference": 50,
+          "cible_2026": 61.3,
+          "cible_2027": 62.33,
+          "cible_2028": 62.31,
+          "unite": "%"
+        },
+        {
+          "nom": "Ratio etudiants/place assise",
+          "valeur_reference": 5,
+          "cible_2026": 2,
+          "cible_2027": 2,
+          "cible_2028": 2,
+          "unite": "ratio"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet de construction et d'equipement des centres universitaires (Phase 1)",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Programme special de couverture des besoins en infrastructures et equipements des UNB",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Creation et investissement dans les filieres cibles techniques et professionnelles",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Projet de construction et d'equipement des infrastructures administratives et pedagogiques",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Creation de la Cite de l'Innovation et du Savoir",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Projet de construction du Centre d'Excellence en Afrique en Sciences Mathematiques Appliquees",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Projet d'appui a l'UNA et UNSTIM",
+          "statut": "En cours"
+        }
+      ],
+      "effectifs": {
+        "2024": {
+          "total": 321,
+          "categorie_A": 170,
+          "categorie_B": 59,
+          "categorie_C": 48,
+          "categorie_D": 41,
+          "categorie_E": 3
+        },
+        "2025": {
+          "total": 308,
+          "categorie_A": 167,
+          "categorie_B": 55,
+          "categorie_C": 43,
+          "categorie_D": 40,
+          "categorie_E": 3
+        },
+        "2026": {
+          "total": 308,
+          "categorie_A": 167,
+          "categorie_B": 55,
+          "categorie_C": 43,
+          "categorie_D": 40,
+          "categorie_E": 3
+        },
+        "2027": {
+          "total": 308,
+          "categorie_A": 167,
+          "categorie_B": 55,
+          "categorie_C": 43,
+          "categorie_D": 40,
+          "categorie_E": 3
+        },
+        "2028": {
+          "total": 308,
+          "categorie_A": 167,
+          "categorie_B": 55,
+          "categorie_C": 43,
+          "categorie_D": 40,
+          "categorie_E": 3
+        }
+      },
+      "contexte": {
+        "vision": "Le Benin dispose a l'horizon 2025, d'un sous-secteur d'Enseignement Superieur et de Recherche Scientifique qui fournit des ressources humaines qualifiees et des resultats de recherche adaptes aux problemes de developpement national",
+        "alignement_pag": "PAG 2021-2026, Pilier 2, Axe strategique 5: Promotion d'une education de qualite et de l'EFTP",
+        "enjeux_principaux": [
+          "Gestion des flux d'etudiants",
+          "Qualite de l'enseignement",
+          "Employabilite des diplomes",
+          "Adequation formation-emploi"
+        ]
+      },
+      "etablissements_sous_tutelle": [
+        "Universite d'Abomey-Calavi (UAC)",
+        "Universite de Parakou (UP)",
+        "Universite Nationale d'Agriculture (UNA)",
+        "Universite Nationale des Sciences Techniques, Ingenierie et Mathematique (UNSTIM)",
+        "Office du Baccalaureat",
+        "Ecole Africaine des Metiers d'Architecture et d'Urbanisme (EAMAU)",
+        "Ecole Inter-Etats des Sciences et Medecine Veterinaires (EISMV)"
+      ]
+    },
+    {
+      "code": "MEF",
+      "nom_complet": "Ministere de l'Economie et des Finances",
+      "code_budgetaire": "014",
+      "budget": {
+        "2025": {
+          "ae": 11277027498,
+          "cp": 56387287549
+        },
+        "2026": {
+          "ae": 16488014110,
+          "cp": 60707261492
+        },
+        "2027": {
+          "ae": 10690193363,
+          "cp": 56792087145
+        },
+        "2028": {
+          "ae": 10636892412,
+          "cp": 57733771265
+        }
+      },
+      "effectifs": {
+        "2025": 4342,
+        "2026": 4342,
+        "2027": 4540,
+        "2028": null
+      },
+      "programmes": [
+        {
+          "code": "026",
+          "nom": "Pilotage et soutien aux services du MEF",
+          "responsable": "HOUNKANRIN Hermann H. Paterson",
+          "poste_responsable": "Directeur de la Planification de l'Administration et des Finances",
+          "objectif_global": "Ameliorer le cadre de gouvernance du ministere",
+          "budget_2026": {
+            "ae": 1500000000,
+            "cp": 7464124742
+          },
+          "effectifs_2026": 154,
+          "depenses_2026": {
+            "personnel": 1768023742,
+            "biens_services": 4196101000,
+            "transferts": 0,
+            "investissements": 1500000000
+          },
+          "actions": [
+            {
+              "code": "026001",
+              "nom": "Pilotage et coordination des interventions",
+              "budget_2026": 3590366848
+            },
+            {
+              "code": "026004",
+              "nom": "Gestion des systemes d'informations et des connaissances",
+              "budget_2026": 455670245
+            },
+            {
+              "code": "026005",
+              "nom": "Planification et Gestion des ressources du ministere",
+              "budget_2026": 3418087649
+            }
+          ],
+          "indicateurs": [
+            {
+              "libelle": "Taux d'execution du plan d'action annuelle de reformes des finances publiques",
+              "unite": "%",
+              "valeur_reference": 100,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Taux de respect des regles de gestion de la documentation par les structures du ministere",
+              "unite": "%",
+              "valeur_reference": 90,
+              "cible_2026": 90,
+              "cible_2027": 90,
+              "cible_2028": 90
+            },
+            {
+              "libelle": "Niveau de satisfaction des usagers/clients vis-a-vis des services numeriques offerts",
+              "unite": "%",
+              "valeur_reference": 100,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Taux de consommation des credits du MEF",
+              "unite": "%",
+              "valeur_reference": 100,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            }
+          ]
+        },
+        {
+          "code": "027",
+          "nom": "Gestion du cadre macroeconomique et du secteur financier",
+          "responsable": "MEDENOU Aristide",
+          "poste_responsable": "Directeur General de l'Economie",
+          "objectif_global": "Consolider la stabilite du cadre macroeconomique",
+          "budget_2026": {
+            "ae": 12988014110,
+            "cp": 25795271744
+          },
+          "effectifs_2026": 126,
+          "depenses_2026": {
+            "personnel": 958712642,
+            "biens_services": 773570992,
+            "transferts": 11074974000,
+            "investissements": 12988014110
+          },
+          "actions": [
+            {
+              "code": "027001",
+              "nom": "Programmation economique et financiere",
+              "budget_2026": 647416651
+            },
+            {
+              "code": "027003",
+              "nom": "Mise en oeuvre et suivi du cadre macroeconomique",
+              "budget_2026": 19679569106
+            },
+            {
+              "code": "027004",
+              "nom": "Developpement du service financier",
+              "budget_2026": 1530022017
+            },
+            {
+              "code": "027005",
+              "nom": "Coordination et Production statistique",
+              "budget_2026": 3250000000
+            },
+            {
+              "code": "027006",
+              "nom": "Supervision de la gestion des entreprises publiques",
+              "budget_2026": 688263970
+            }
+          ],
+          "indicateurs": [
+            {
+              "libelle": "Ecart (en absolu) entre les realisations et les previsions des indicateurs macroeconomiques TCE",
+              "unite": "%",
+              "valeur_reference": 0.3,
+              "cible_2026": 0.3,
+              "cible_2027": 0.3,
+              "cible_2028": null
+            },
+            {
+              "libelle": "Proportion des declarations d'operations suspectes (DOS) traitees",
+              "unite": "%",
+              "valeur_reference": 100,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": null
+            },
+            {
+              "libelle": "Taux des SFD exercant dans la legalite",
+              "unite": "%",
+              "valeur_reference": 80,
+              "cible_2026": 80,
+              "cible_2027": 100,
+              "cible_2028": null
+            },
+            {
+              "libelle": "Nombre de bulletins et rapports sur les statistiques socio-economiques produits et publies",
+              "unite": "nombre",
+              "valeur_reference": 37,
+              "cible_2026": 37,
+              "cible_2027": 37,
+              "cible_2028": null
+            },
+            {
+              "libelle": "Nombre de sessions du CNS tenues",
+              "unite": "nombre",
+              "valeur_reference": 2,
+              "cible_2026": 2,
+              "cible_2027": 2,
+              "cible_2028": null
+            }
+          ]
+        },
+        {
+          "code": "028",
+          "nom": "Mobilisation des ressources financieres et gestion de la tresorerie de l'Etat",
+          "responsable": "KARIMOU ASSOUMA Oumara",
+          "poste_responsable": "Directeur General du Tresor et de la Comptabilite Publique",
+          "objectif_global": "Assurer une gestion efficace et optimale des finances publiques",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 19934938208
+          },
+          "effectifs_2026": 3230,
+          "depenses_2026": {
+            "personnel": 15633938208,
+            "biens_services": 2986000000,
+            "transferts": 1315000000,
+            "investissements": 0
+          },
+          "actions": [
+            {
+              "code": "028002",
+              "nom": "Mobilisation de recettes fiscales",
+              "budget_2026": 10016218936
+            },
+            {
+              "code": "028003",
+              "nom": "Mobilisation des recettes non fiscales du Tresor et gestion de la tresorerie de l'Etat",
+              "budget_2026": 4768853522
+            },
+            {
+              "code": "028004",
+              "nom": "Cooperation internationale",
+              "budget_2026": 634386311
+            },
+            {
+              "code": "028006",
+              "nom": "Gestion de la dette publique",
+              "budget_2026": 4164493000
+            },
+            {
+              "code": "028007",
+              "nom": "Audit et inspection des regies financieres",
+              "budget_2026": 350986439
+            }
+          ],
+          "indicateurs": [
+            {
+              "libelle": "Taux de mobilisation des recettes fiscales interieures",
+              "unite": "%",
+              "valeur_reference": 102.86,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Taux de mobilisation des recettes douanieres",
+              "unite": "%",
+              "valeur_reference": null,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Taux de mobilisation des recettes non fiscales du Tresor",
+              "unite": "%",
+              "valeur_reference": 118.15,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Proportion des titres de depenses budgetaires payes dans le delai",
+              "unite": "%",
+              "valeur_reference": 88.48,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Taux de recouvrement des prets retrocedes, bonifies et avalises",
+              "unite": "%",
+              "valeur_reference": 100,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            }
+          ]
+        },
+        {
+          "code": "029",
+          "nom": "Gestion des depenses publiques",
+          "responsable": "KITIHOUN SEMASSA NARCISSE",
+          "poste_responsable": "Assistant(e)",
+          "objectif_global": "Ameliorer l'efficacite de l'allocation et de la gestion des depenses publiques",
+          "budget_2026": {
+            "ae": 2000000000,
+            "cp": 7512926798
+          },
+          "effectifs_2026": 832,
+          "depenses_2026": {
+            "personnel": 4538925798,
+            "biens_services": 1974001000,
+            "transferts": 0,
+            "investissements": 1000000000
+          },
+          "actions": [
+            {
+              "code": "029001",
+              "nom": "Programmation et suivi de l'execution budgetaire",
+              "budget_2026": 2681332396
+            },
+            {
+              "code": "029002",
+              "nom": "Controle budgetaire des depenses publiques (controle a priori)",
+              "budget_2026": 1600984393
+            },
+            {
+              "code": "029003",
+              "nom": "Controle des marches publics",
+              "budget_2026": 770787581
+            },
+            {
+              "code": "029004",
+              "nom": "Audit et Controle interne",
+              "budget_2026": 906328904
+            },
+            {
+              "code": "029005",
+              "nom": "Gestion des biens meubles et immeubles de l'Etat",
+              "budget_2026": 1553493524
+            }
+          ],
+          "indicateurs": [
+            {
+              "libelle": "Taux d'execution financiere du budget de l'Etat",
+              "unite": "%",
+              "valeur_reference": 80,
+              "cible_2026": 90,
+              "cible_2027": 95,
+              "cible_2028": 95
+            },
+            {
+              "libelle": "Pourcentage de politiques transversales prises en compte dans le budget des ministeres",
+              "unite": "%",
+              "valeur_reference": 66,
+              "cible_2026": 50,
+              "cible_2027": 50,
+              "cible_2028": 66
+            },
+            {
+              "libelle": "Proportion des dossiers d'engagement approuves dans le delai",
+              "unite": "%",
+              "valeur_reference": 95,
+              "cible_2026": 100,
+              "cible_2027": 100,
+              "cible_2028": 100
+            },
+            {
+              "libelle": "Pourcentage de dossiers de marches traites dans le delai",
+              "unite": "%",
+              "valeur_reference": 80,
+              "cible_2026": 90,
+              "cible_2027": 95,
+              "cible_2028": 98
+            },
+            {
+              "libelle": "Taux de mise en oeuvre des recommandations d'audit de l'IGF",
+              "unite": "%",
+              "valeur_reference": 92,
+              "cible_2026": 93,
+              "cible_2027": 94,
+              "cible_2028": 95
+            },
+            {
+              "libelle": "Proportion de ministeres ayant mis en oeuvre le controle interne",
+              "unite": "%",
+              "valeur_reference": 70,
+              "cible_2026": 80,
+              "cible_2027": 90,
+              "cible_2028": 100
+            }
+          ]
+        }
+      ],
+      "depenses_par_nature": {
+        "2026": {
+          "personnel": 22899600390,
+          "biens_services": 9929672992,
+          "transferts_courants": 12389974000,
+          "investissements": 15488014110,
+          "investissement_etat": 12488014110,
+          "transferts_capital": 3000000000
+        },
+        "2027": {
+          "personnel": 23782246790,
+          "biens_services": 9929672992,
+          "transferts_courants": 12389974000,
+          "investissements": 10690193363,
+          "investissement_etat": 7690193363,
+          "transferts_capital": 3000000000
+        },
+        "2028": {
+          "personnel": 24777231861,
+          "biens_services": 9929672992,
+          "transferts_courants": 12389974000,
+          "investissements": 10636892412,
+          "investissement_etat": 4400000000,
+          "transferts_capital": 6236892412
+        }
+      },
+      "ressources": {
+        "2026": {
+          "interieures": 60707261492,
+          "exterieures": 0,
+          "contributions_budgetaires": 60707261492,
+          "emprunts": 0,
+          "dons": 0
+        },
+        "2027": {
+          "interieures": 56792087145,
+          "exterieures": 0,
+          "contributions_budgetaires": 56792087145,
+          "emprunts": 0,
+          "dons": 0
+        },
+        "2028": {
+          "interieures": 57733771265,
+          "exterieures": 0,
+          "contributions_budgetaires": 57733771265,
+          "emprunts": 0,
+          "dons": 0
+        }
+      },
+      "indicateurs_cles": [
+        {
+          "libelle": "Proportion des criteres de convergence de l'UEMOA respectes",
+          "objectif": "Consolider la stabilite du cadre macroeconomique",
+          "source": "Rapport economique et financier / Rapport sur la surveillance multilaterale"
+        },
+        {
+          "libelle": "Taux de mobilisation des recettes du budget general",
+          "objectif": "Assurer une gestion efficace et optimale des finances publiques",
+          "source": "RAPEX, Rapport de fin d'annee (DGB)"
+        },
+        {
+          "libelle": "Qualite des depenses publiques",
+          "objectif": "Ameliorer l'efficacite de l'allocation et de la gestion des depenses publiques",
+          "source": "RAP du Programme"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet de Gestion du Systeme d'Informations Statistiques",
+          "programme": "027 - Gestion du cadre macroeconomique et du secteur financier"
+        },
+        {
+          "nom": "Projet ReFORME",
+          "programme": "027 - Gestion du cadre macroeconomique et du secteur financier"
+        },
+        {
+          "nom": "Projet de renforcement des acteurs et d'operationnalisation du systeme d'information statistique des ministeres",
+          "programme": "027 - Gestion du cadre macroeconomique et du secteur financier"
+        },
+        {
+          "nom": "Projet decennal de gouvernance economique et de delivrance des services",
+          "programme": "027 - Gestion du cadre macroeconomique et du secteur financier"
+        },
+        {
+          "nom": "Construction du batiment des archives et du centre de formation professionnelle de l'Administration centrale des finances",
+          "programme": "029 - Gestion des depenses publiques"
+        },
+        {
+          "nom": "Modernisation des regies financieres",
+          "description": "Compte d'affectation speciale",
+          "programme": "MEF - Compte d'affectation speciale"
+        },
+        {
+          "nom": "Prevention et gestion des catastrophes",
+          "description": "Compte d'affectation speciale",
+          "programme": "MEF - Compte d'affectation speciale"
+        }
+      ],
+      "axes_strategiques": [
+        "Renforcement du cadre de gouvernance du Ministere",
+        "Amelioration de la gouvernance de l'environnement macroeconomique",
+        "Renforcement de la surveillance du secteur financier",
+        "Mobilisation des ressources pour le financement du developpement",
+        "Promotion de la gouvernance financiere"
+      ],
+      "mission": "Concevoir, mettre en oeuvre, suivre et evaluer la politique generale de l'Etat en matiere budgetaire, economique, financiere et monetaire, en matiere de constitution et de conservation du patrimoine foncier et immobilier de l'Etat et en matiere de cooperation.",
+      "structures_principales": [
+        "Direction Generale du Budget (DGB)",
+        "Direction Generale des Impots (DGI)",
+        "Direction Generale des Douanes (DGD)",
+        "Direction Generale du Tresor et de la Comptabilite Publique (DGTCP)",
+        "Direction Generale de l'Economie (DGE)",
+        "Direction Generale du Secteur Financier (DGSF)",
+        "Direction Generale de la Cooperation Internationale (DGCI)",
+        "Direction Generale des Participations de l'Etat et de la Denationalisation (DGPED)",
+        "Direction Generale du Materiel et de la Logistique (DGML)",
+        "Caisse Autonome de Gestion de la Dette (CAGD)",
+        "Institut National de la Statistique et de la Demographie (INStaD)",
+        "Inspection Generale des Finances (IGF)",
+        "Inspection Generale des Regies Financieres (IGRF)",
+        "Agence nationale du domaine et du foncier (ANDF)",
+        "Agence nationale de surveillance des systemes financiers decentralises (ANSSFD)",
+        "Cellule nationale de traitement des informations financieres (CNTIF)"
+      ],
+      "budget_annexe": {
+        "nom": "Programme Assurance Retraite des Agents de l'Etat",
+        "code": "031",
+        "budget_2026": {
+          "ae": 0,
+          "cp": 90600000000
+        },
+        "depenses_2026": {
+          "personnel": 150000000,
+          "biens_services": 850000000,
+          "transferts_courants": 89600000000
+        }
+      },
+      "contexte_2026": {
+        "croissance_pib_2024": 7.5,
+        "deficit_budgetaire_2024": 3.0,
+        "risque_surendettement": "modere",
+        "inflation_2024": 1.2,
+        "dette_pib_2024": 53.4,
+        "critere_convergence_uemoa": "respecte pour la premiere fois en 5 ans"
+      }
+    },
+    {
+      "code": "MDGL",
+      "nom_complet": "Ministere de la Decentralisation et de la Gouvernance Locale",
+      "budget": {
+        "2025": {
+          "ae": 25154756500,
+          "cp": 53452983505
+        },
+        "2026": {
+          "ae": 24577255333,
+          "cp": 55294205226
+        },
+        "2027": {
+          "ae": 0,
+          "cp": 56973472013
+        },
+        "2028": {
+          "ae": 0,
+          "cp": 76440031899
+        }
+      },
+      "ressources": {
+        "interieures": 55294205226,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 2430494893,
+        "biens_services": 3870074970,
+        "transferts": 24368850030,
+        "investissements": 24624785333
+      },
+      "programmes": [
+        {
+          "code": "024",
+          "nom": "Pilotage et soutien aux services du MDGL",
+          "budget_2026": 5000000000,
+          "objectif": "Contribuer a la creation des conditions institutionnelles et organisationnelles d'un developpement territorial inclusif, equitable et durable",
+          "actions": [
+            "Pilotage et coordination des activites des structures",
+            "Planification et gestion des ressources humaines, materielles et financieres",
+            "Modernisation du systeme d'informations et de communication"
+          ]
+        },
+        {
+          "code": "025",
+          "nom": "Gouvernance et developpement a la base",
+          "budget_2026": 35000000000,
+          "objectif": "Ameliorer la qualite de la gouvernance locale et promouvoir le developpement a la base",
+          "actions": [
+            "Amelioration de la qualite de la gouvernance locale",
+            "Renforcement du developpement a la base",
+            "Relance de l'economie locale et de l'intercommunalite"
+          ]
+        },
+        {
+          "code": "026",
+          "nom": "Appui a la deconcentration",
+          "budget_2026": 15294205226,
+          "objectif": "Renforcer la deconcentration pour ameliorer l'efficacite de l'Etat au niveau territorial",
+          "actions": [
+            "Amelioration de la performance de l'administration territoriale",
+            "Renforcement des capacites des prefectures et services deconcentres",
+            "Integration du processus de planification nationale et locale"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de transfert de ressources aux communes",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Nombre de communes accompagnees",
+          "valeur_reference": 77,
+          "cible_2026": 77,
+          "cible_2028": 77,
+          "unite": "nombre"
+        },
+        {
+          "nom": "Taux de couverture des services publics locaux",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Reforme structurelle du secteur de la decentralisation",
+          "budget": 10000000000,
+          "description": "Mise en oeuvre de la reforme structurelle du secteur de la decentralisation"
+        },
+        {
+          "nom": "Transferts de ressources aux communes",
+          "budget": 24368850030,
+          "description": "Poursuite des transferts de ressources aux communes pour assurer leur autonomie financiere"
+        },
+        {
+          "nom": "Politique Nationale de Decentralisation et de Deconcentration (PONADEC)",
+          "budget": 0,
+          "description": "Mise en oeuvre de la politique nationale de decentralisation et de deconcentration"
+        }
+      ],
+      "effectifs": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 0
+      }
+    },
+    {
+      "code": "MJL",
+      "nom_complet": "Ministere de la Justice et de la Legislation",
+      "budget": {
+        "2025": {
+          "ae": 45820000000,
+          "cp": 37655467244
+        },
+        "2026": {
+          "ae": 12827098223,
+          "cp": 43233695932
+        },
+        "2027": {
+          "ae": 12240647334,
+          "cp": 43229330955
+        },
+        "2028": {
+          "ae": 14600000000,
+          "cp": 46203534708
+        }
+      },
+      "ressources": {
+        "interieures": 43233695932,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 13310932709,
+        "biens_services": 4676303000,
+        "transferts": 12419362000,
+        "investissements": 12827098223
+      },
+      "programmes": [
+        {
+          "code": "017",
+          "nom": "Pilotage et soutien aux services du MJL",
+          "budget_2026": 5000000000,
+          "objectif": "Renforcer les capacites institutionnelles et la gestion des ressources du secteur",
+          "actions": [
+            "Pilotage et coordination du Ministere",
+            "Gestion des ressources humaines, materielles et financieres",
+            "Planification, programmation et suivi-evaluation"
+          ]
+        },
+        {
+          "code": "018",
+          "nom": "Cadre legislatif, normatif et institutionnel",
+          "budget_2026": 3000000000,
+          "objectif": "Renforcer l'independance et l'integrite des acteurs de la justice et moderniser le cadre legislatif",
+          "actions": [
+            "Elaboration des projets de loi et decrets",
+            "Codification des textes juridiques",
+            "Suivi de la cooperation juridique multilaterale et bilaterale"
+          ]
+        },
+        {
+          "code": "019",
+          "nom": "Services judiciaires",
+          "budget_2026": 20000000000,
+          "objectif": "Ameliorer les performances des services judiciaires et faciliter l'acces a la justice",
+          "actions": [
+            "Extension de la carte judiciaire",
+            "Renforcement des effectifs du personnel judiciaire",
+            "Digitalisation des services judiciaires",
+            "Operationnalisation de l'aide juridictionnelle"
+          ]
+        },
+        {
+          "code": "020",
+          "nom": "Systeme penitentiaire",
+          "budget_2026": 10000000000,
+          "objectif": "Ameliorer les services offerts par le systeme penitentiaire et les conditions de detention",
+          "actions": [
+            "Modernisation du systeme penitentiaire",
+            "Mise en oeuvre des peines alternatives a l'incarceration",
+            "Reinsertion socio-professionnelle des personnes privees de liberte"
+          ]
+        },
+        {
+          "code": "021",
+          "nom": "Droits Humains",
+          "budget_2026": 5233695932,
+          "objectif": "Ameliorer le respect des droits de l'homme et assurer la protection de l'enfance",
+          "actions": [
+            "Promotion et protection des droits humains",
+            "Protection judiciaire de l'enfance",
+            "Mise en oeuvre des instruments internationaux des droits de l'homme"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de couverture judiciaire",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Delai moyen de traitement des dossiers",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "jours"
+        },
+        {
+          "nom": "Taux de surpopulation carcerale",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet de construction et equipement des juridictions et etablissements penitentiaires",
+          "budget": 10000000000,
+          "description": "Construction et equipement des palais de justice et prisons"
+        },
+        {
+          "nom": "Projet de modernisation du systeme d'informations judiciaires",
+          "budget": 2000000000,
+          "description": "Interconnexion et connectivite des juridictions et sites centraux du ministere"
+        },
+        {
+          "nom": "Projet d'amelioration de l'acces aux services judiciaires",
+          "budget": 5000000000,
+          "description": "Amelioration de l'acces a la justice pour tous les citoyens"
+        }
+      ],
+      "effectifs": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 0
+      }
+    },
+    {
+      "code": "MTCA",
+      "code_budget": "034",
+      "nom_complet": "Ministere du Tourisme, de la Culture et des Arts",
+      "budget": {
+        "2025": {
+          "ae": 58799965991,
+          "cp": 65131900231
+        },
+        "2026": {
+          "ae": 27622675934,
+          "cp": 36700125685
+        },
+        "2027": {
+          "ae": 24639977242,
+          "cp": 33762326646
+        },
+        "2028": {
+          "ae": 27550000000,
+          "cp": 36722901481
+        }
+      },
+      "ressources": {
+        "interieures": 36700125685,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 1371958751,
+        "biens_services": 2917091000,
+        "transferts": 4788400000,
+        "investissements": 27622675934
+      },
+      "programmes": [
+        {
+          "code": "096",
+          "nom": "Pilotage et soutien aux services du MTCA",
+          "budget_2026": {
+            "ae": 2576152000,
+            "cp": 6865201751
+          },
+          "objectif": "Ameliorer les performances des structures du Ministere",
+          "actions": [
+            "Pilotage et coordination",
+            "Planification Programmation et Suivi-Evaluation",
+            "Ressources humaines, materielles et financieres",
+            "Information et archives"
+          ]
+        },
+        {
+          "code": "092",
+          "nom": "Tourisme",
+          "budget_2026": {
+            "ae": 12523261967,
+            "cp": 15367461967
+          },
+          "objectif": "Developper un tourisme durable, inclusif et diversifie",
+          "actions": [
+            "Developpement de l'offre touristique",
+            "Promotion de la destination Benin",
+            "Amenagement des sites touristiques",
+            "Formation des acteurs du tourisme"
+          ]
+        },
+        {
+          "code": "094",
+          "nom": "Culture et Arts",
+          "budget_2026": {
+            "ae": 12523261967,
+            "cp": 14467461967
+          },
+          "objectif": "Promouvoir un ecosysteme culturel et artistique durable",
+          "actions": [
+            "Valorisation du patrimoine culturel",
+            "Promotion des industries culturelles et creatives",
+            "Developpement des infrastructures culturelles",
+            "Formation des acteurs culturels"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux d'execution des formations qualifiantes et diplomantes prevues dans le Plan de formation",
+          "valeur_2025": null,
+          "cible_2026": 80,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de satisfaction des structures de l'execution de leur plan de travail annuel",
+          "valeur_2025": null,
+          "cible_2026": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Nombre de rapports de suivi et de revues trimestriels elabores",
+          "valeur_2025": null,
+          "cible_2026": 4,
+          "unite": "nombre"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Musee international de la Memoire et de l'Esclavage (MIME)",
+          "description": "Musee au Fort portugais de Ouidah pour la memoire de l'esclavage",
+          "statut": "En cours de finalisation"
+        },
+        {
+          "nom": "Musee des Rois et Amazones du Danxome (MuRAD)",
+          "description": "Valorisation de l'histoire du royaume du Dahomey",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Vodun Days",
+          "description": "Festival annuel pour magnifier et assumer le Vodun comme patrimoine beninois",
+          "statut": "Operationnel"
+        },
+        {
+          "nom": "Route des couvents vodun",
+          "description": "Rehabilitation des couverts vodun et definition de standards sur les rites et pratiques",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Reinventer la cite lacustre de Ganvie",
+          "description": "Faire de Ganvie une destination de vacances authentique et unique",
+          "statut": "Partiellement operationnel"
+        },
+        {
+          "nom": "Club Med Avlekete",
+          "description": "Village de vacances du Club Med a Avlekete",
+          "statut": "En construction"
+        }
+      ],
+      "effectifs": {
+        "2025": 189,
+        "2026": 188,
+        "2027": 188,
+        "2028": 188
+      }
+    },
+    {
+      "code": "MSPORTS",
+      "code_budget": "029",
+      "nom_complet": "Ministere des Sports",
+      "budget": {
+        "2025": {
+          "ae": 23923409342,
+          "cp": 31815293376
+        },
+        "2026": {
+          "ae": 22846818685,
+          "cp": 30650062424
+        },
+        "2027": {
+          "ae": 23307813712,
+          "cp": 31140255869
+        },
+        "2028": {
+          "ae": 13081400000,
+          "cp": 20940353552
+        }
+      },
+      "ressources": {
+        "interieures": 30650062424,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 826918739,
+        "biens_services": 2485486000,
+        "transferts": 4490839000,
+        "investissements": 22846818685
+      },
+      "programmes": [
+        {
+          "code": "099",
+          "nom": "Pilotage et soutien aux services du Msport",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 2116243739
+          },
+          "objectif": "Ameliorer la performance du Ministere",
+          "actions": [
+            "Pilotage et coordination",
+            "Planification, programmation et suivi evaluation",
+            "Ressources humaines, materielles et financieres",
+            "Information et archives"
+          ]
+        },
+        {
+          "code": "091",
+          "nom": "Sport",
+          "budget_2026": {
+            "ae": 21289381185,
+            "cp": 23093818685
+          },
+          "objectif": "Developper et promouvoir le sport au Benin",
+          "actions": [
+            "Developpement des infrastructures sportives",
+            "Promotion du sport de masse",
+            "Sport d'elite et haut niveau",
+            "Formation des acteurs du sport"
+          ]
+        },
+        {
+          "code": "090",
+          "nom": "Jeunesse et loisirs",
+          "budget_2026": {
+            "ae": 1557437500,
+            "cp": 5440000000
+          },
+          "objectif": "Promouvoir l'epanouissement de la jeunesse et le developpement des loisirs",
+          "actions": [
+            "Education civique et citoyenne des jeunes",
+            "Promotion des loisirs sains",
+            "Participation et engagement des jeunes"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Indice de satisfaction des usagers",
+          "valeur_2025": null,
+          "cible_2026": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de mise en oeuvre des recommandations issues des missions de controle et d'inspection",
+          "valeur_2025": null,
+          "cible_2026": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion de structures ayant atteint au moins 75% d'execution physique",
+          "valeur_2025": null,
+          "cible_2026": 80,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Construction de stades omnisports",
+          "description": "Amelioration de la couverture communale en infrastructures sportives",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Academie de tennis",
+          "description": "Formation des jeunes talents en tennis",
+          "statut": "Planifie"
+        },
+        {
+          "nom": "Academie de football feminin",
+          "description": "Promotion du football feminin et formation des jeunes joueuses",
+          "statut": "Planifie"
+        },
+        {
+          "nom": "Terrains polyvalents",
+          "description": "Construction de terrains polyvalents dans les communes",
+          "statut": "En cours"
+        }
+      ],
+      "effectifs": {
+        "2025": 84,
+        "2026": 84,
+        "2027": 83,
+        "2028": 83
+      }
+    },
+    {
+      "code": "MASM",
+      "code_budget": "026",
+      "nom_complet": "Ministere des Affaires Sociales et de la Microfinance",
+      "budget": {
+        "2025": {
+          "ae": 18197067999,
+          "cp": 26983852509
+        },
+        "2026": {
+          "ae": 19511067999,
+          "cp": 28813543175
+        },
+        "2027": {
+          "ae": 16030172763,
+          "cp": 25445381280
+        },
+        "2028": {
+          "ae": 16030172763,
+          "cp": 25557735775
+        }
+      },
+      "ressources": {
+        "interieures": 28813543175,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 2945755176,
+        "biens_services": 3603736800,
+        "transferts": 2752983200,
+        "investissements": 19511067999
+      },
+      "programmes": [
+        {
+          "code": "032",
+          "nom": "Pilotage et soutien aux services du MASM",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 5302475176
+          },
+          "objectif": "Ameliorer la gouvernance et la performance du ministere",
+          "actions": [
+            "Pilotage et coordination inclusive",
+            "Planification, suivi-evaluation et gestion des ressources sensibles au genre",
+            "Gestion inclusive du systeme d'information et des archives"
+          ]
+        },
+        {
+          "code": "033",
+          "nom": "Promotion socio-economique des couches vulnerables",
+          "budget_2026": {
+            "ae": 19511067999,
+            "cp": 21000000000
+          },
+          "objectif": "Ameliorer le bien-etre des couches vulnerables",
+          "actions": [
+            "Protection sociale des groupes vulnerables",
+            "Promotion de la famille et de l'enfant",
+            "Promotion du genre et autonomisation de la femme",
+            "Reinsertion sociale et solidarite nationale"
+          ]
+        },
+        {
+          "code": "034",
+          "nom": "Developpement de l'industrie de la microfinance",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 2511067999
+          },
+          "objectif": "Faciliter l'acces aux services financiers a tous",
+          "actions": [
+            "Promotion de l'inclusion financiere",
+            "Appui aux systemes financiers decentralises",
+            "Developpement de produits financiers innovants"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de mise en oeuvre des recommandations des missions de controle et d'inspection",
+          "valeur_2025": null,
+          "cible_2026": 75,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion des structures supervisees respectant les normes administratives",
+          "valeur_2025": null,
+          "cible_2026": 80,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution physique du PTA du MASM",
+          "valeur_2025": null,
+          "cible_2026": 85,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet ARCH",
+          "description": "Assurance pour le Renforcement du Capital Humain - volet protection sociale",
+          "statut": "Operationnel"
+        },
+        {
+          "nom": "Projet GBESSOKE",
+          "description": "Programme d'appui aux personnes agees et vulnerables",
+          "statut": "Operationnel"
+        },
+        {
+          "nom": "Fonds National de Microfinance (FNM)",
+          "description": "Financement des activites des couches vulnerables via le microcredit",
+          "statut": "Operationnel"
+        },
+        {
+          "nom": "Guichets Uniques de Protection Sociale (GUPS)",
+          "description": "Amelioration de l'acces aux services de protection sociale",
+          "statut": "En cours de renforcement"
+        }
+      ],
+      "effectifs": {
+        "2025": 305,
+        "2026": 297,
+        "2027": 287,
+        "2028": 287
+      }
+    },
+    {
+      "code": "MND",
+      "nom_complet": "Ministere du Numerique et de la Digitalisation",
+      "code_budgetaire": "035",
+      "budget": {
+        "2025": {
+          "ae": 13114082762,
+          "cp": 29033966192
+        },
+        "2026": {
+          "ae": 18662303286,
+          "cp": 27238035553
+        },
+        "2027": {
+          "ae": 14404804592,
+          "cp": 24208580570
+        },
+        "2028": {
+          "ae": 13493263068,
+          "cp": 23336825974
+        }
+      },
+      "effectifs": {
+        "2025": 366,
+        "2026": 350,
+        "2027": 350,
+        "2028": 322
+      },
+      "depenses_par_nature": {
+        "2026": {
+          "personnel": 1043044893,
+          "biens_services": 1332781919,
+          "transferts_courants": 7398584455,
+          "investissements": 17463624286,
+          "investissement_etat": 7660212194,
+          "transferts_capital": 9803412092
+        }
+      },
+      "ressources": {
+        "2026": {
+          "interieures": 20738035553,
+          "exterieures": 6500000000,
+          "emprunts": 6500000000,
+          "dons": 0,
+          "contributions_budgetaires": 20738035553
+        }
+      },
+      "programmes": [
+        {
+          "code": "100",
+          "nom": "Pilotage et soutien aux services du MND",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 2184235167
+          },
+          "budget_2027": {
+            "ae": 0,
+            "cp": 2209471795
+          },
+          "budget_2028": {
+            "ae": 0,
+            "cp": 2243665487
+          },
+          "effectifs": {
+            "2025": 244,
+            "2026": 232,
+            "2027": 232,
+            "2028": 204
+          },
+          "objectif": "Ameliorer la performance des secteurs du numerique et de la digitalisation",
+          "finalite": "Amelioration des performances des secteurs du Numerique, de la Digitalisation et des medias a travers l'efficacite des interventions de l'Administration du Ministere",
+          "actions": [
+            {
+              "code": "100001",
+              "nom": "Pilotage et coordination du ministere",
+              "budget_2026": 415631180,
+              "unites": [
+                "Cabinet du Ministre",
+                "Inspection Generale du Ministere",
+                "Secretariat General du Ministere"
+              ]
+            },
+            {
+              "code": "100002",
+              "nom": "Planification, programmation, et suivi-evaluation",
+              "budget_2026": 132544305,
+              "unites": [
+                "Personne Responsable des Marches Publics"
+              ]
+            },
+            {
+              "code": "100003",
+              "nom": "Ressources humaines, materielles, financieres",
+              "budget_2026": 1500396629,
+              "unites": [
+                "Direction de la Planification, de l'Administration et des Finances"
+              ]
+            },
+            {
+              "code": "100005",
+              "nom": "Systeme d'informations et archives",
+              "budget_2026": 135663053,
+              "unites": [
+                "Direction des Systemes d'Information"
+              ]
+            }
+          ],
+          "responsable": "KPOCHEME Comlan Amour Abel",
+          "poste_responsable": "Directeur de la Planification de l'Administration et des Finances"
+        },
+        {
+          "code": "109",
+          "nom": "Medias",
+          "budget_2026": {
+            "ae": 5227411054,
+            "cp": 12681648973
+          },
+          "budget_2027": {
+            "ae": 7425804592,
+            "cp": 14881705248
+          },
+          "budget_2028": {
+            "ae": 5514263068,
+            "cp": 12972416605
+          },
+          "effectifs": {
+            "2025": 58,
+            "2026": 56,
+            "2027": 56,
+            "2028": 56
+          },
+          "objectif": "Moderniser les infrastructures de production media et soutenir l'amelioration des contenus",
+          "finalite": "Modernisation du paysage audiovisuel et de presse",
+          "actions": [
+            {
+              "code": "109001",
+              "nom": "Acces des citoyens aux medias et a l'information de qualite",
+              "budget_2026": 7231712839,
+              "unites": [
+                "Direction des Medias"
+              ]
+            },
+            {
+              "code": "109003",
+              "nom": "Modernisation des medias de services publics",
+              "budget_2026": 5449936134
+            }
+          ],
+          "responsable": "GBAGUIDI TOKANDJI Appolinaire",
+          "poste_responsable": "Directeur",
+          "projets": [
+            "Projet Acces des Citoyens aux Medias et a l'information de Qualite",
+            "Projet de Modernisation des Medias de Services Publics",
+            "Projet Television Numerique Terrestre"
+          ]
+        },
+        {
+          "code": "111",
+          "nom": "Numerique",
+          "budget_2026": {
+            "ae": 13434892232,
+            "cp": 12372151413
+          },
+          "budget_2027": {
+            "ae": 6979000000,
+            "cp": 7117403527
+          },
+          "budget_2028": {
+            "ae": 7979000000,
+            "cp": 8120743882
+          },
+          "effectifs": {
+            "2025": 64,
+            "2026": 62,
+            "2027": 62,
+            "2028": 62
+          },
+          "objectif": "Promouvoir la transformation numerique du Benin pour une croissance economique durable et inclusive",
+          "finalite": "Promouvoir la transformation numerique du Benin pour une croissance economique durable et inclusive grace a des technologies numeriques innovantes et efficientes",
+          "actions": [
+            {
+              "code": "111001",
+              "nom": "Infrastructures et Usages numeriques",
+              "budget_2026": 8790788255,
+              "unites": [
+                "Direction du Numerique"
+              ]
+            },
+            {
+              "code": "111002",
+              "nom": "Dematerialisation et Securite des systemes d'informations",
+              "budget_2026": 1581363158,
+              "unites": [
+                "Direction de la Digitalisation"
+              ]
+            },
+            {
+              "code": "111003",
+              "nom": "Transformation numerique des collectivites locales",
+              "budget_2026": 2000000000
+            }
+          ],
+          "responsable": "OKE Yissegnon Remy",
+          "poste_responsable": "Directeur",
+          "projets": [
+            "Deploiement de l'internet haut et tres haut debit phase 1",
+            "Projet de Developpement des Usages et de la Confiance Numerique",
+            "Projet de Deploiement de l'Internet Haut et tres Haut Debit sur tout le territoire (Phase 2)",
+            "Projet Integre de Transformation Numerique des Regions Rurales",
+            "SMART GOUV (Phase 2)",
+            "Projet Transformation numerique des collectivites locales"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "programme": "100",
+          "nom": "Taux de mise en oeuvre des recommandations du comite de maitrise des risques",
+          "valeur_reference": 95,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "programme": "100",
+          "nom": "Taux de mise en oeuvre des recommandations du comite d'audit",
+          "valeur_reference": 100,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "programme": "100",
+          "nom": "Taux d'execution physique du plan de travail annuel du Ministere",
+          "valeur_reference": 38.87,
+          "cible_2026": 70,
+          "cible_2027": 75,
+          "cible_2028": 75,
+          "unite": "%"
+        },
+        {
+          "programme": "100",
+          "nom": "Taux d'execution du budget du Ministere",
+          "valeur_reference": 38.99,
+          "cible_2026": 80,
+          "cible_2027": 80,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "programme": "100",
+          "nom": "Taux d'adoption de la Gestion Electronique des courriers/documents (GEC/GED)",
+          "valeur_reference": 55,
+          "cible_2026": 80,
+          "cible_2027": 90,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "programme": "109",
+          "nom": "Taux de couverture du territoire national en signaux de la TNT",
+          "valeur_reference": 95,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "programme": "109",
+          "nom": "Taux de penetration de la TNT",
+          "valeur_reference": null,
+          "cible_2026": 10,
+          "cible_2027": 20,
+          "cible_2028": 45,
+          "unite": "%"
+        },
+        {
+          "programme": "109",
+          "nom": "Proportion de professionnels des medias formes",
+          "valeur_reference": null,
+          "cible_2026": 10,
+          "cible_2027": 15,
+          "cible_2028": 15,
+          "unite": "%"
+        },
+        {
+          "programme": "109",
+          "nom": "Taux de realisation du plan de modernisation de la SRTB",
+          "valeur_reference": 20,
+          "cible_2026": 60,
+          "cible_2027": 80,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "programme": "109",
+          "nom": "Audience des organes de presse de service public (SRTB et ONIP)",
+          "valeur_reference": 20,
+          "cible_2026": 80,
+          "cible_2027": 90,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Taux de penetration internet haut debit",
+          "valeur_reference": 55.4,
+          "cible_2026": 75,
+          "cible_2027": 80,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Taux d'adoption des services numeriques",
+          "valeur_reference": 50,
+          "cible_2026": 60,
+          "cible_2027": 70,
+          "cible_2028": 80,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Taux de conformite des systemes d'information au referentiel PSSIE",
+          "valeur_reference": null,
+          "cible_2026": 30,
+          "cible_2027": 35,
+          "cible_2028": 50,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Indice Global de Cybersecurite",
+          "valeur_reference": 85,
+          "cible_2026": 85,
+          "cible_2027": 95,
+          "cible_2028": 97,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Taux d'accroissement de la dematerialisation des services publics",
+          "valeur_reference": 5,
+          "cible_2026": 10,
+          "cible_2027": 15,
+          "cible_2028": 20,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Proportion de communes ayant au moins un e-service accessible sur le portail national",
+          "valeur_reference": null,
+          "cible_2026": 10,
+          "cible_2027": 60,
+          "cible_2028": 87,
+          "unite": "%"
+        },
+        {
+          "programme": "111",
+          "nom": "Pourcentage de communes connectees ayant acces a l'internet haut debit",
+          "valeur_reference": 87,
+          "cible_2026": 97,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Deploiement de l'internet haut et tres haut debit",
+          "description": "Couverture du territoire national en internet haut et tres haut debit - Phase 1 et Phase 2",
+          "programme": "111"
+        },
+        {
+          "nom": "SMART GOUV Phase 2",
+          "description": "Projet d'administration intelligente",
+          "programme": "111"
+        },
+        {
+          "nom": "Projet de Developpement des Usages et de la Confiance Numerique",
+          "description": "Developpement des usages numeriques et renforcement de la confiance numerique",
+          "programme": "111"
+        },
+        {
+          "nom": "Projet Integre de Transformation Numerique des Regions Rurales",
+          "description": "Transformation numerique des zones rurales",
+          "programme": "111"
+        },
+        {
+          "nom": "Transformation numerique des collectivites locales",
+          "description": "Renforcement de l'attractivite numerique des collectivites locales",
+          "programme": "111",
+          "budget_2026": 2000000000
+        },
+        {
+          "nom": "Television Numerique Terrestre (TNT)",
+          "description": "Deploiement du reseau de collecte et de diffusion de la TNT couvrant tout le territoire national",
+          "programme": "109"
+        },
+        {
+          "nom": "Modernisation de la SRTB",
+          "description": "Plan de modernisation de la Societe de Radiodiffusion-Television du Benin",
+          "programme": "109"
+        },
+        {
+          "nom": "Dorsale nationale par fibre optique",
+          "description": "74 communes traversees par la fibre optique, plus de 2000 km de fibres optiques installees",
+          "programme": "111"
+        },
+        {
+          "nom": "Data Center National",
+          "description": "Mise en place et mise en service du Data Center National",
+          "programme": "111"
+        },
+        {
+          "nom": "Portail national des services publics",
+          "description": "Plus de 250 e-services disponibles avec plateforme d'interoperabilite",
+          "programme": "111"
+        },
+        {
+          "nom": "Infrastructure PKI",
+          "description": "Deploiement et operationnalisation de l'infrastructure a cle publique",
+          "programme": "111"
+        },
+        {
+          "nom": "Plateforme nationale des paiements electroniques",
+          "description": "Mise en place d'une plateforme nationale des paiements electroniques",
+          "programme": "111"
+        }
+      ],
+      "axes_strategiques": [
+        "Accroissement de l'efficacite du Ministere du Numerique et de la Digitalisation",
+        "Developpement massif des investissements publics et prives pour le renforcement de l'acces a l'internet haut debit et aux services numeriques",
+        "Promotion d'une presse plurielle et responsable pour le rayonnement national et international du Benin"
+      ],
+      "mission": "Conception, suivi et evaluation de la politique generale de l'Etat en matiere de communications electroniques, de developpement du numerique et de transformation digitale, de l'administration publique, des entreprises et des autres secteurs de la societe, ainsi que dans le secteur des medias, de l'information et de la communication",
+      "realisations_recentes": [
+        "Renforcement de la dorsale nationale par fibre optique (74 communes couvertes)",
+        "Construction de reseaux metropolitains a Cotonou et Porto-Novo",
+        "Construction de 30 sites LTE pour ameliorer les services telephoniques et internet",
+        "Installation du reseau de Television Numerique Terrestre",
+        "Adoption de la strategie nationale de l'intelligence artificielle et des megadonnees",
+        "Mise en place et mise en service du Data Center National",
+        "Vote et promulgation de la loi portant Code du Numerique",
+        "Restructuration du secteur public des telecommunications (SBIN)",
+        "Recensement a Vocation d'Identification de la Population (RAVIP)",
+        "Deploiement et operationnalisation de l'Infrastructure PKI",
+        "Mise en place de la plateforme nationale des paiements electroniques",
+        "Mise en service du portail national des services publics avec plus de 250 e-services",
+        "Construction de salles multimedias dans les ecoles",
+        "Operationnalisation de l'ASIN (fusion ANSSI, ASSI, ADN, ABSUEP)"
+      ],
+      "organismes_sous_tutelle": [
+        {
+          "nom": "Agence des Systemes d'Information et du Numerique (ASIN)",
+          "description": "Agence specialisee issue de la fusion de l'ANSSI, ASSI, ADN et ABSUEP"
+        },
+        {
+          "nom": "Societe Beninoise des Infrastructures Numeriques (SBIN)",
+          "description": "Gestion des infrastructures numeriques de gros et de detail"
+        },
+        {
+          "nom": "Office de Radiodiffusion et Television du Benin (ORTB)",
+          "description": "Media de service public - radiodiffusion et television"
+        },
+        {
+          "nom": "Societe Beninoise d'Infrastructures de Radiodiffusion (SBIR)",
+          "description": "Infrastructures de radiodiffusion et diffusion TNT"
+        },
+        {
+          "nom": "Office National d'Imprimerie et de Presse (ONIP)",
+          "description": "Imprimerie et presse"
+        }
+      ],
+      "decret_reference": "Decret n2021-308 du 09 juin 2021 portant Attributions, Organisation et Fonctionnement"
+    },
+    {
+      "code": "MPMEPE",
+      "nom_complet": "Ministere des Petites et Moyennes Entreprises et de la Promotion de l'Emploi",
+      "mission": "La definition, le suivi de la mise en oeuvre et l'evaluation de la politique generale de l'Etat en matiere de promotion des petites et moyennes entreprises et de l'emploi, conformement aux conventions internationales, aux lois, reglements et autres instruments juridiques en vigueur en Republique du Benin.",
+      "budget": {
+        "2025": {
+          "ae": 10809283069,
+          "cp": 20448282120
+        },
+        "2026": {
+          "ae": 9940000000,
+          "cp": 19560702079
+        },
+        "2027": {
+          "ae": 920000000,
+          "cp": 10558209460
+        },
+        "2028": {
+          "ae": 910000000,
+          "cp": 10563109228
+        }
+      },
+      "effectifs": {
+        "2025": 131,
+        "2026": 132,
+        "2027": 132,
+        "2028": 129
+      },
+      "effectifs_par_programme": {
+        "pilotage_soutien": {
+          "2025": 71,
+          "2026": 71,
+          "2027": 71,
+          "2028": 71
+        },
+        "emploi": {
+          "2025": 18,
+          "2026": 18,
+          "2027": 18,
+          "2028": 18
+        },
+        "artisanat": {
+          "2025": 17,
+          "2026": 18,
+          "2027": 18,
+          "2028": 18
+        },
+        "appui_pme": {
+          "2025": 25,
+          "2026": 25,
+          "2027": 25,
+          "2028": 22
+        }
+      },
+      "programmes": [
+        {
+          "code": "050",
+          "nom": "Pilotage et soutien aux services du MPMEPE",
+          "objectif_strategique": "Ameliorer la gouvernance et la performance du ministere",
+          "responsable": "MOUSSA Noureni",
+          "poste_responsable": "Directeur de la Planification de l'Administration et des Finances",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 2022447920
+          },
+          "budget_2027": {
+            "ae": 0,
+            "cp": 2036803254
+          },
+          "budget_2028": {
+            "ae": 0,
+            "cp": 2049020453
+          },
+          "actions": [
+            {
+              "code": "050001",
+              "nom": "Pilotage et coordination",
+              "budget_2026": 439956224,
+              "structures": [
+                "Cabinet du Ministre",
+                "Delegation au Controle des Marches Publics",
+                "Inspection Generale du Ministere",
+                "Personne Responsable des Marches Publics",
+                "Secretariat General du Ministere"
+              ]
+            },
+            {
+              "code": "050002",
+              "nom": "Ressources humaines, materielles, financieres",
+              "budget_2026": 1287916684,
+              "structures": [
+                "Direction de la Planification, de l'Administration et des Finances"
+              ]
+            },
+            {
+              "code": "050003",
+              "nom": "Planification, programmation et suivi-evaluation",
+              "budget_2026": 140000000,
+              "structures": []
+            },
+            {
+              "code": "050004",
+              "nom": "Information et archives",
+              "budget_2026": 154575012,
+              "structures": [
+                "Direction des Systemes d'Information"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "051",
+          "nom": "Emploi",
+          "objectif_strategique": "Creer un environnement favorable a la promotion de l'emploi decent et durable",
+          "responsable": "FAIZOUN Nonvile Elodie",
+          "poste_responsable": "Directeur(trice)",
+          "budget_2026": {
+            "ae": 6800000000,
+            "cp": 9073512964
+          },
+          "budget_2027": {
+            "ae": 0,
+            "cp": 2274262886
+          },
+          "budget_2028": {
+            "ae": 0,
+            "cp": 2274901112
+          },
+          "actions": [
+            {
+              "code": "051004",
+              "nom": "Renforcement de l'employabilite et de l'insertion professionnelle",
+              "budget_2026": 8800000000,
+              "structures": [
+                "Agence Nationale pour l'Emploi"
+              ]
+            },
+            {
+              "code": "051006",
+              "nom": "Dynamisation du secteur de l'emploi (organisation, coordination, management)",
+              "budget_2026": 273512964,
+              "structures": [
+                "Direction de la Promotion de l'Emploi"
+              ]
+            }
+          ],
+          "projets": [
+            "Projet d'Inclusion des Jeunes"
+          ]
+        },
+        {
+          "code": "052",
+          "nom": "Artisanat",
+          "objectif_strategique": "Ameliorer la contribution du secteur de l'artisanat a la croissance economique",
+          "responsable": "SINKENI N'DAH ROBERT",
+          "poste_responsable": "Directeur(trice)",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 2977353153
+          },
+          "budget_2027": {
+            "ae": 0,
+            "cp": 2978714432
+          },
+          "budget_2028": {
+            "ae": 0,
+            "cp": 2979872957
+          },
+          "actions": [
+            {
+              "code": "052001",
+              "nom": "Promotion de l'artisanat professionnel",
+              "budget_2026": 1000000000,
+              "structures": [
+                "Chambre des Metiers de l'Artisanat du Benin"
+              ]
+            },
+            {
+              "code": "052002",
+              "nom": "Financement du secteur de l'artisanat",
+              "budget_2026": 1700000000,
+              "structures": [
+                "Fonds de Developpement de l'Artisanat"
+              ]
+            },
+            {
+              "code": "052003",
+              "nom": "Renforcement du cadre institutionnel, legislatif et reglementaire",
+              "budget_2026": 277353153,
+              "structures": [
+                "Direction de l'Artisanat et des Organisations Professionnelles"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "053",
+          "nom": "Appui aux PME",
+          "objectif_strategique": "Contribuer a l'accroissement de la productivite de l'economie",
+          "responsable": "OBALE Luc Gbokanle",
+          "poste_responsable": "Directeur",
+          "budget_2026": {
+            "ae": 3140000000,
+            "cp": 5487388042
+          },
+          "budget_2027": {
+            "ae": 920000000,
+            "cp": 3268428888
+          },
+          "budget_2028": {
+            "ae": 910000000,
+            "cp": 3259314706
+          },
+          "actions": [
+            {
+              "code": "053005",
+              "nom": "Promotion de la Gouvernance de l'ecosysteme et de la Competitivite accrue des MPME",
+              "budget_2026": 1472042042,
+              "structures": [
+                "Agence de Developpement des PME",
+                "Direction de la Promotion des Petites et Moyennes Entreprise"
+              ]
+            },
+            {
+              "code": "053006",
+              "nom": "Financement des MPME",
+              "budget_2026": 4015346000,
+              "structures": []
+            }
+          ],
+          "projets": [
+            "Projet d'Appui a l'entrepreneuriat au Benin"
+          ]
+        }
+      ],
+      "depenses_par_nature": {
+        "2025": {
+          "personnel": 442653051,
+          "biens_et_services": 1807346000,
+          "transferts_courants": 7389000000,
+          "investissements": 10809283069
+        },
+        "2026": {
+          "personnel": 424356079,
+          "biens_et_services": 1807346000,
+          "transferts_courants": 7389000000,
+          "investissements": 9940000000
+        },
+        "2027": {
+          "personnel": 441863460,
+          "biens_et_services": 1807346000,
+          "transferts_courants": 7389000000,
+          "investissements": 920000000
+        },
+        "2028": {
+          "personnel": 456763228,
+          "biens_et_services": 1807346000,
+          "transferts_courants": 7389000000,
+          "investissements": 910000000
+        }
+      },
+      "ressources": {
+        "2025": {
+          "interieures": 9638999051,
+          "exterieures": 10809283069,
+          "emprunt": 8328000000,
+          "dons": 2481283069
+        },
+        "2026": {
+          "interieures": 9620702079,
+          "exterieures": 9940000000,
+          "emprunt": 9000000000,
+          "dons": 940000000
+        },
+        "2027": {
+          "interieures": 9638209460,
+          "exterieures": 920000000,
+          "emprunt": 0,
+          "dons": 920000000
+        },
+        "2028": {
+          "interieures": 9653109228,
+          "exterieures": 910000000,
+          "emprunt": 0,
+          "dons": 910000000
+        }
+      },
+      "indicateurs_cles": [
+        {
+          "programme": "Pilotage et soutien aux services du MPMEPE",
+          "indicateur": "Taux de mise en oeuvre des reformes au sein du Ministere",
+          "unite": "Pourcentage",
+          "valeur_reference": 100,
+          "cible_2026": 100,
+          "cible_2027": 100,
+          "cible_2028": 100,
+          "source": "Rapport d'activites",
+          "structure_responsable": "SGM"
+        },
+        {
+          "programme": "Pilotage et soutien aux services du MPMEPE",
+          "indicateur": "Taux de mise en oeuvre des recommandations issues des missions de supervision, de coordination et de controle",
+          "unite": "Pourcentage",
+          "valeur_reference": 92,
+          "cible_2026": 95,
+          "cible_2027": 95,
+          "cible_2028": 95,
+          "source": "Rapport d'activites et ou d'audit",
+          "structure_responsable": "IGM"
+        },
+        {
+          "programme": "Pilotage et soutien aux services du MPMEPE",
+          "indicateur": "Taux d'execution financiere du PTA",
+          "unite": "Pourcentage",
+          "valeur_reference": 95,
+          "cible_2026": 95,
+          "cible_2027": 95,
+          "cible_2028": 95,
+          "source": "Releve du SIGFP",
+          "structure_responsable": "DPAF"
+        },
+        {
+          "programme": "Pilotage et soutien aux services du MPMEPE",
+          "indicateur": "Indice de satisfaction du personnel du ministere",
+          "unite": "Point",
+          "valeur_reference": 0.9,
+          "cible_2026": 0.95,
+          "cible_2027": 0.98,
+          "cible_2028": 0.98,
+          "source": "Rapport d'enquete",
+          "structure_responsable": "DPAF"
+        },
+        {
+          "programme": "Pilotage et soutien aux services du MPMEPE",
+          "indicateur": "Taux d'execution physique du PTA",
+          "unite": "Pourcentage",
+          "valeur_reference": 90,
+          "cible_2026": 92,
+          "cible_2027": 95,
+          "cible_2028": 95,
+          "source": "Rapport de revue",
+          "structure_responsable": "DPAF"
+        },
+        {
+          "programme": "Pilotage et soutien aux services du MPMEPE",
+          "indicateur": "Taux de satisfaction des usagers en matiere d'information",
+          "unite": "Pourcentage",
+          "valeur_reference": 95,
+          "cible_2026": 95,
+          "cible_2027": 95,
+          "cible_2028": 95,
+          "source": "Rapport d'enquete",
+          "structure_responsable": "DSI"
+        },
+        {
+          "programme": "Emploi",
+          "indicateur": "Taux de prise en charge des beneficiaires de programmes d'emploi",
+          "unite": "Pourcentage",
+          "valeur_reference": 80,
+          "cible_2026": 80,
+          "cible_2027": 80,
+          "cible_2028": 80,
+          "source": "Rapport de performance du programme",
+          "structure_responsable": "AnpE"
+        },
+        {
+          "programme": "Emploi",
+          "indicateur": "Pourcentage de statistiques de routine sur l'emploi mises a jour a bonne date",
+          "unite": "Pourcentage",
+          "valeur_reference": 80,
+          "cible_2026": 80,
+          "cible_2027": 80,
+          "cible_2028": 80,
+          "source": "Rapport Annuel de Performance",
+          "structure_responsable": "AnpE"
+        },
+        {
+          "programme": "Emploi",
+          "indicateur": "Taux d'employabilite des beneficiaires des programmes de promotion de l'emploi",
+          "unite": "Pourcentage",
+          "valeur_reference": 85,
+          "cible_2026": 85,
+          "cible_2027": 85,
+          "cible_2028": 85,
+          "source": "Rapport de performance du programme",
+          "structure_responsable": "AnpE"
+        },
+        {
+          "programme": "Emploi",
+          "indicateur": "Taux de mise en oeuvre du plan de consolidation de la reforme du Guichet Unique de Promotion de l'Emploi",
+          "unite": "Pourcentage",
+          "valeur_reference": 50,
+          "cible_2026": 80,
+          "cible_2027": 90,
+          "cible_2028": 100,
+          "source": "Rapport Annuel de Performance",
+          "structure_responsable": "DPE"
+        },
+        {
+          "programme": "Emploi",
+          "indicateur": "Nombre de mesures prises dans le cadre de la gouvernance du secteur de l'emploi",
+          "unite": "Nombre",
+          "valeur_reference": 4,
+          "cible_2026": 6,
+          "cible_2027": 8,
+          "cible_2028": 10,
+          "source": "Rapport Annuel de Performance",
+          "structure_responsable": "DPE"
+        },
+        {
+          "programme": "Artisanat",
+          "indicateur": "Nombre de textes legislatifs et reglementaires adoptes reglementant l'artisanat",
+          "unite": "Unite",
+          "valeur_reference": 11,
+          "cible_2026": 8,
+          "cible_2027": 8,
+          "cible_2028": 5,
+          "source": "Rapport de performance du programme",
+          "structure_responsable": "DA"
+        },
+        {
+          "programme": "Artisanat",
+          "indicateur": "Nombre d'entreprises artisanales ayant beneficie d'un financement, competitifs sur le marche national ou international",
+          "unite": "Nombre",
+          "valeur_reference": 41,
+          "cible_2026": 50,
+          "cible_2027": 50,
+          "cible_2028": 50,
+          "source": "Rapport d'activites",
+          "structure_responsable": "FDA"
+        },
+        {
+          "programme": "Artisanat",
+          "indicateur": "Nombre d'artisans formes, competitifs sur le marche national ou international",
+          "unite": "Nombre",
+          "valeur_reference": 600,
+          "cible_2026": 500,
+          "cible_2027": 500,
+          "cible_2028": 400,
+          "source": "Rapport d'activites",
+          "structure_responsable": "FDA"
+        },
+        {
+          "programme": "Appui aux PME",
+          "indicateur": "Taux de mise en oeuvre des recommandations issues des concertations entre les intervenants",
+          "unite": "Pourcentage",
+          "valeur_reference": null,
+          "cible_2026": 80,
+          "cible_2027": 90,
+          "cible_2028": 95,
+          "source": "Rapport de suivi",
+          "structure_responsable": "DPPME"
+        },
+        {
+          "programme": "Appui aux PME",
+          "indicateur": "Nombre de partenariats avec des institutions de normalisation pour accompagner les MPME dans l'amelioration de la qualite",
+          "unite": "Nombre",
+          "valeur_reference": null,
+          "cible_2026": 10,
+          "cible_2027": 15,
+          "cible_2028": 20,
+          "source": "Les conventions de partenariat",
+          "structure_responsable": "ADPME/MPMEPE"
+        },
+        {
+          "programme": "Appui aux PME",
+          "indicateur": "Taux de participation des entreprises locales aux evenements internationaux de promotion commerciale",
+          "unite": "Pourcentage",
+          "valeur_reference": null,
+          "cible_2026": 25,
+          "cible_2027": 50,
+          "cible_2028": 75,
+          "source": "Rapport de suivi",
+          "structure_responsable": "ADPME/MPMEPE"
+        },
+        {
+          "programme": "Appui aux PME",
+          "indicateur": "Nombre de formations et accompagnements sur la gestion financiere et l'acces aux financements",
+          "unite": "Nombre",
+          "valeur_reference": null,
+          "cible_2026": 6,
+          "cible_2027": 6,
+          "cible_2028": 8,
+          "source": "Rapport de suivi du PTA",
+          "structure_responsable": "ADPME/MPMEPE"
+        },
+        {
+          "programme": "Appui aux PME",
+          "indicateur": "Taux d'acces des MPME aux financements par rapport aux demandes soumises",
+          "unite": "Pourcentage",
+          "valeur_reference": null,
+          "cible_2026": 25,
+          "cible_2027": 40,
+          "cible_2028": 60,
+          "source": "Rapport final du comite de credit",
+          "structure_responsable": "ADPME/MPMEPE"
+        },
+        {
+          "programme": "Appui aux PME",
+          "indicateur": "Nombre de MPME beneficiant d'un financement adapte a leur taille et a leur secteur d'activite",
+          "unite": "Nombre",
+          "valeur_reference": null,
+          "cible_2026": 50,
+          "cible_2027": 100,
+          "cible_2028": 150,
+          "source": "Rapport d'enquete de satisfaction",
+          "structure_responsable": "ADPME/MPMEPE"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Projet d'Inclusion des Jeunes",
+          "programme": "Emploi",
+          "description": "Projet visant le renforcement de l'employabilite et de l'insertion professionnelle des jeunes",
+          "financement": "Ressources exterieures (emprunt et dons)"
+        },
+        {
+          "nom": "Projet d'Appui a l'entrepreneuriat au Benin",
+          "programme": "Appui aux PME",
+          "description": "Projet visant la promotion de la gouvernance de l'ecosysteme et la competitivite accrue des MPME",
+          "financement": "Ressources exterieures (emprunt et dons)"
+        },
+        {
+          "nom": "Guichet Unique de Promotion de l'Emploi (GUPE)",
+          "programme": "Emploi",
+          "description": "Mecanisme integre d'optimisation des interventions en faveur du renforcement du cadre unique de promotion de l'emploi des jeunes au Benin, operationnalise par l'Agence nationale pour l'Emploi (AnpE)",
+          "financement": "Budget de l'Etat"
+        },
+        {
+          "nom": "Guichet Unique de Promotion des PME",
+          "programme": "Appui aux PME",
+          "description": "Dispositif visant a federer l'ensemble des interventions des structures d'appui aux PME avec un mecanisme de financement adapte aux micro, petites et moyennes entreprises",
+          "financement": "Budget de l'Etat"
+        },
+        {
+          "nom": "Fonds de Developpement de l'Artisanat (FDA)",
+          "programme": "Artisanat",
+          "description": "Mecanisme de financement ayant pour mission de contribuer a la promotion et au developpement du secteur de l'artisanat au Benin",
+          "financement": "Budget de l'Etat (transferts courants)"
+        },
+        {
+          "nom": "Chambre des Metiers de l'Artisanat du Benin (CMA-Benin)",
+          "programme": "Artisanat",
+          "description": "Etablissement public a caractere professionnel charge de la representation, la promotion du secteur et la protection des interets des artisans beninois et des entreprises artisanales",
+          "financement": "Budget de l'Etat (transferts courants)"
+        },
+        {
+          "nom": "Agence de Developpement des Petites et Moyennes Entreprises (ADPME)",
+          "programme": "Appui aux PME",
+          "description": "Agence creee pour renforcer la competitivite des entreprises et mettre en oeuvre divers programmes d'accompagnement et de soutien aux PME",
+          "financement": "Budget de l'Etat"
+        }
+      ],
+      "operateurs_publics": [
+        {
+          "nom": "Agence Nationale pour l'Emploi (AnpE)",
+          "programme": "Emploi",
+          "mission": "Contribuer a l'elaboration et a la mise en oeuvre de la politique nationale de l'emploi. Operationnalise le Guichet Unique de Promotion de l'Emploi."
+        },
+        {
+          "nom": "Fonds de Developpement de l'Artisanat (FDA)",
+          "programme": "Artisanat",
+          "mission": "Mecanisme de financement contribuant a la promotion et au developpement du secteur de l'artisanat au Benin."
+        },
+        {
+          "nom": "Chambre des Metiers de l'Artisanat du Benin (CMA-Benin)",
+          "programme": "Artisanat",
+          "mission": "Representation, promotion du secteur et protection des interets des artisans beninois et des entreprises artisanales."
+        },
+        {
+          "nom": "Agence de Developpement des Petites et Moyennes Entreprises (ADPME)",
+          "programme": "Appui aux PME",
+          "mission": "Mise en oeuvre de divers programmes d'accompagnement et de soutien aux PME pour renforcer la competitivite des entreprises."
+        }
+      ],
+      "politiques_publiques": [
+        "Politique Nationale de l'Emploi (PNE) adoptee en Conseil des Ministres le 11 mars 2020",
+        "Loi 2020-003 pour la Promotion et le Developpement des Micros, Petites et Moyennes Entreprises en Republique du Benin",
+        "Plan strategique 2025-2029 du MPMEPE approuve en Conseil des Ministres le 23 juillet 2025",
+        "Plan strategique 2025-2029 de l'Agence nationale pour l'Emploi (AnpE) approuve en Conseil des Ministres le 24 septembre 2025",
+        "Plan strategique 2025-2029 de l'Agence de Developpement des Petites et Moyennes Entreprises (ADPME) adopte en Conseil des Ministres le 23 avril 2025",
+        "Loi n 2020-24 portant creation des Chambres des metiers de l'artisanat du Benin adoptee par l'Assemblee nationale le 28 juillet 2020"
+      ],
+      "vision": "Le Benin, a l'horizon 2025 est un pays a croissance forte, inclusive et durable par l'eclosion d'entreprises competitives, creatrices de richesses et d'emplois",
+      "axes_strategiques": [
+        "Renforcement des capacites des structures d'encadrement des PME",
+        "Promouvoir la creation et la perennisation des PME",
+        "Amelioration de la competitivite des PME en vue de leur permettre de s'adapter aux exigences de l'integration regionale et internationale",
+        "Promouvoir une meilleure adequation entre la formation et l'emploi"
+      ],
+      "source": "DPPD 2026-2028 MPMEPE - Decembre 2025",
+      "date_edition": "16 decembre 2025"
+    },
+    {
+      "code": "MAE",
+      "nom_complet": "Ministere des Affaires Etrangeres",
+      "budget": {
+        "2025": {
+          "ae": 1900000000,
+          "cp": 19177722282
+        },
+        "2026": {
+          "ae": 2150000000,
+          "cp": 18259735905
+        },
+        "2027": {
+          "ae": 2500000000,
+          "cp": 19034652249
+        },
+        "2028": {
+          "ae": 2500000000,
+          "cp": 19475682082
+        }
+      },
+      "ressources": {
+        "interieures": 18259735905,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 9436034905,
+        "biens_services": 6573701000,
+        "transferts": 100000000,
+        "investissements": 2150000000
+      },
+      "programmes": [
+        {
+          "code": "022",
+          "nom": "Pilotage et Soutien aux Services du MAE",
+          "budget_2026": 4793148447,
+          "objectif": "Promouvoir une administration moderne et performante, assurer la bonne gouvernance au MAE",
+          "actions": [
+            "Pilotage et coordination",
+            "Amelioration de la gestion des ressources humaines, materielles, financieres du MAE",
+            "Planification, programmation et gestion des ressources"
+          ]
+        },
+        {
+          "code": "023",
+          "nom": "Diplomatie et Relations Exterieures",
+          "budget_2026": 1807206000,
+          "objectif": "Contribuer a la dynamisation de l'action diplomatique et mobiliser les decideurs internationaux pour le financement du developpement",
+          "actions": [
+            "Animation du dialogue politique",
+            "Encadrement technique et protocolaire des rencontres internationales",
+            "Mise en oeuvre des instruments juridiques internationaux"
+          ]
+        },
+        {
+          "code": "103",
+          "nom": "Attractivite et Rayonnement du Benin a l'Exterieur",
+          "budget_2026": 11659381458,
+          "objectif": "Consolider le rayonnement du Benin sur la scene internationale et promouvoir la diaspora beninoise",
+          "actions": [
+            "Promotion de la diaspora beninoise",
+            "Assistance et protection consulaire",
+            "Renforcement de l'image du Benin a l'exterieur"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de satisfaction des usagers du Ministere",
+          "valeur_reference": 70,
+          "cible_2026": 80,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de mise en oeuvre des recommandations d'audits",
+          "valeur_reference": 64,
+          "cible_2026": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'Execution Physique (TEP) du MAE",
+          "valeur_reference": 90,
+          "cible_2026": 92,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'Execution Financiere (TEF) du Ministere",
+          "valeur_reference": 85,
+          "cible_2026": 90,
+          "cible_2028": 95,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Programme de construction et de renovation des infrastructures dans les missions diplomatiques",
+          "budget": 1385000000,
+          "description": "Construction et renovation des batiments des missions diplomatiques et a la centrale"
+        }
+      ],
+      "effectifs": {
+        "2025": 164,
+        "2026": 164,
+        "2027": 175,
+        "2028": 175
+      }
+    },
+    {
+      "code": "MIC",
+      "nom_complet": "Ministere de l'Industrie et du Commerce",
+      "code_budgetaire": "025",
+      "budget": {
+        "2025": {
+          "ae": 472940000,
+          "cp": 6344182550
+        },
+        "2026": {
+          "ae": 1772940000,
+          "cp": 8928068971
+        },
+        "2027": {
+          "ae": 472940000,
+          "cp": 8714220679
+        },
+        "2028": {
+          "ae": 472940000,
+          "cp": 8235861433
+        }
+      },
+      "ressources": {
+        "interieures_2026": 8928068971,
+        "exterieures_2026": 0,
+        "emprunts_2026": 0,
+        "dons_2026": 0,
+        "contributions_budgetaires_2026": 8928068971
+      },
+      "depenses_par_nature_2026": {
+        "personnel": 1163222971,
+        "biens_services": 1651906000,
+        "transferts_courants": 4860000000,
+        "investissements": 1252940000,
+        "investissement_etat": 472940000,
+        "transferts_capital": 780000000
+      },
+      "programmes": [
+        {
+          "code": "073",
+          "nom": "Pilotage et soutien aux services du MIC",
+          "budget_2026": 1842342337,
+          "objectif": "Renforcer les bases de la gouvernance et de la coordination sectorielle",
+          "actions": [
+            "Pilotage et coordination",
+            "Ressources humaines, materielles et financieres",
+            "Planification Programmation et Suivi-Evaluation",
+            "Information et archives"
+          ],
+          "responsable": "ZIME Herman"
+        },
+        {
+          "code": "074",
+          "nom": "Industrie",
+          "budget_2026": 0,
+          "objectif": "Creer des conditions propices a l'eclosion des entreprises industrielles",
+          "actions": [
+            "Consolidation et attractivite du cadre reglementaire",
+            "Renforcement des capacites des entreprises industrielles"
+          ]
+        },
+        {
+          "code": "075",
+          "nom": "Commerce",
+          "budget_2026": 0,
+          "objectif": "Accroitre la contribution du commerce a la croissance economique durable et a la reduction de la pauvrete",
+          "actions": [
+            "Amelioration du cadre reglementaire de commercialisation des produits locaux",
+            "Promotion du label national Benin",
+            "Surveillance du marche"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Pourcentage de gestionnaires de credits ayant obtenu au moins la mention Satisfaisant",
+          "valeur_reference": null,
+          "cible_2026": 90,
+          "cible_2028": 90,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution financiere du budget du Ministere",
+          "valeur_reference": 76.37,
+          "cible_2026": 95,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux d'execution du Plan de passation des marches",
+          "valeur_reference": 24.5,
+          "cible_2026": 95,
+          "cible_2028": 95,
+          "unite": "%"
+        },
+        {
+          "nom": "Proportion d'outils de programmation et de suivi-evaluation elabores dans les delais",
+          "valeur_reference": null,
+          "cible_2026": 100,
+          "cible_2028": 100,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Promotion du Made in Benin",
+          "budget": 0,
+          "description": "Valorisation des produits locaux sur les marches nationaux, regionaux et internationaux"
+        },
+        {
+          "nom": "Renforcement des capacites des corps de controles",
+          "budget": 0,
+          "description": "Formation et equipement des agents de controle du marche"
+        }
+      ],
+      "effectifs": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 0
+      },
+      "axes_strategiques": [
+        "Consolidation et attractivite du Cadre reglementaire et institutionnel de gestion des entreprises industrielles",
+        "Renforcement des capacites des entreprises industrielles",
+        "Amelioration du cadre reglementaire de commercialisation des produits locaux",
+        "Promotion du label national benin",
+        "Renforcement des capacites des corps de controles et cadres du ministere",
+        "Promotion d'une gouvernance sectorielle efficace",
+        "Renforcement des reformes sectorielles et institutionnelles"
+      ],
+      "mission": "Conception, suivi et evaluation de la politique generale de l'Etat en matiere d'industrie et du commerce",
+      "vision": "D'ici 2030, le Benin produit et rend disponible en quantite, en qualite et a moindre cout, tant pour la consommation interne, que pour l'exportation, les produits locaux manufactures"
+    },
+    {
+      "code": "MDC",
+      "nom_complet": "Ministere du Developpement et de la Coordination de l'Action Gouvernementale",
+      "budget": {
+        "2025": {
+          "ae": 2309090850,
+          "cp": 8010409447
+        },
+        "2026": {
+          "ae": 3099520000,
+          "cp": 8655080614
+        },
+        "2027": {
+          "ae": 2500000000,
+          "cp": 8118157067
+        },
+        "2028": {
+          "ae": 3209090850,
+          "cp": 8895612245
+        }
+      },
+      "ressources": {
+        "interieures": 8655080614,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 1809948614,
+        "biens_services": 2748795000,
+        "transferts": 996817000,
+        "investissements": 3099520000
+      },
+      "programmes": [
+        {
+          "code": "015",
+          "nom": "Pilotage et soutien aux services du MDC",
+          "budget_2026": 3500000000,
+          "objectif": "Renforcer le capital humain et la bonne gouvernance du ministere",
+          "actions": [
+            "Renforcement du capital humain et des capacites institutionnelles",
+            "Poursuite de la modernisation des services du MDC",
+            "Promotion du genre, de l'environnement et de la culture de redevabilite",
+            "Renforcement de la qualite de l'assistance-conseil aux communes"
+          ]
+        },
+        {
+          "code": "016",
+          "nom": "Orientation et evaluation des politiques de developpement",
+          "budget_2026": 5155080614,
+          "objectif": "Consolider les systemes nationaux de planification du developpement et d'evaluation des politiques publiques",
+          "actions": [
+            "Dynamisation de la veille strategique et de la reflexion prospective",
+            "Consolidation de la planification du developpement",
+            "Renforcement de la coordination et du mecanisme de suivi des ODD",
+            "Promotion de la fonction et de la culture evaluative"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux d'execution du PAG",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "%"
+        },
+        {
+          "nom": "Score ODD du Benin",
+          "valeur_reference": 55.6,
+          "cible_2026": 60,
+          "cible_2028": 65,
+          "unite": "score/100"
+        },
+        {
+          "nom": "Nombre de politiques publiques evaluees",
+          "valeur_reference": 0,
+          "cible_2026": 0,
+          "cible_2028": 0,
+          "unite": "nombre"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Vision nationale BENIN 2060 ALAFIA",
+          "budget": 0,
+          "description": "Mise en oeuvre de la vision nationale de developpement intitulee BENIN 2060 ALAFIA, un Monde de Splendeurs"
+        },
+        {
+          "nom": "Cadre Decennal d'Acceleration des ODD (2021-2030)",
+          "budget": 0,
+          "description": "Coordination et suivi de la mise en oeuvre des Objectifs de Developpement Durable"
+        },
+        {
+          "nom": "Politique Nationale d'Evaluation (2025-2034)",
+          "budget": 0,
+          "description": "Developpement de la culture d'evaluation des politiques publiques"
+        }
+      ],
+      "effectifs": {
+        "2025": 265,
+        "2026": 265,
+        "2027": 265,
+        "2028": 265
+      }
+    },
+    {
+      "code": "MTFP",
+      "code_budget": "018",
+      "nom_complet": "Ministere du Travail et de la Fonction Publique",
+      "budget": {
+        "2025": {
+          "ae": 300000000,
+          "cp": 7995442006
+        },
+        "2026": {
+          "ae": 300000000,
+          "cp": 7960795958
+        },
+        "2027": {
+          "ae": 300000000,
+          "cp": 8062173556
+        },
+        "2028": {
+          "ae": 300000000,
+          "cp": 8168390521
+        }
+      },
+      "ressources": {
+        "interieures": 7955295958,
+        "exterieures": 0,
+        "emprunts": 0,
+        "dons": 0
+      },
+      "depenses_par_nature": {
+        "personnel": 3230000958,
+        "biens_services": 4384795000,
+        "transferts": 46000000,
+        "investissements": 300000000
+      },
+      "programmes": [
+        {
+          "code": "042",
+          "nom": "Pilotage et soutien aux services du MTFP",
+          "budget_2026": {
+            "ae": 273000000,
+            "cp": 4907795958
+          },
+          "objectif": "Ameliorer la gouvernance et la performance du ministere",
+          "actions": [
+            "Pilotage et coordination du Ministere",
+            "Prospective, planification et suivi-evaluation des actions du Ministere",
+            "Gestion des ressources humaines, materielles, financieres et immaterielles du Ministere",
+            "Information et archives"
+          ]
+        },
+        {
+          "code": "043",
+          "nom": "Promotion du Travail et de la Securite Sociale",
+          "budget_2026": {
+            "ae": 27000000,
+            "cp": 1526500000
+          },
+          "objectif": "Promouvoir le travail decent et la securite sociale",
+          "actions": [
+            "Promotion des normes du travail",
+            "Dialogue social",
+            "Protection sociale des travailleurs",
+            "Lutte contre le travail des enfants"
+          ]
+        },
+        {
+          "code": "044",
+          "nom": "Modernisation de l'administration publique",
+          "budget_2026": {
+            "ae": 0,
+            "cp": 1526500000
+          },
+          "objectif": "Moderniser l'Administration publique",
+          "actions": [
+            "Reformes administratives et institutionnelles",
+            "Gestion previsionnelle des ressources humaines de l'Etat",
+            "Formation continue des agents de l'Etat",
+            "Promotion de l'ethique et des valeurs"
+          ]
+        }
+      ],
+      "indicateurs_cles": [
+        {
+          "nom": "Taux de satisfaction des usagers du Ministere",
+          "valeur_2025": 55,
+          "cible_2026": 60,
+          "unite": "%"
+        },
+        {
+          "nom": "Pourcentage des gestionnaires de credit ayant obtenu au moins 80% des resultats",
+          "valeur_2025": 70,
+          "cible_2026": 60,
+          "unite": "%"
+        },
+        {
+          "nom": "Taux de mise en oeuvre des recommandations issues des missions d'audit et d'inspection",
+          "valeur_2025": 55,
+          "cible_2026": 80,
+          "unite": "%"
+        }
+      ],
+      "projets_majeurs": [
+        {
+          "nom": "Programme de Renforcement des Capacites du MTFP (PRC-MTFP)",
+          "description": "Renforcement des capacites institutionnelles et humaines du ministere",
+          "statut": "Operationnel"
+        },
+        {
+          "nom": "Systeme Integre de Gestion des Ressources Humaines",
+          "description": "Mise en place d'un systeme integre de gestion des RH de l'Etat",
+          "statut": "En cours"
+        },
+        {
+          "nom": "Plan Strategique des Reformes Administratives et Institutionnelles (PSRAI)",
+          "description": "Mise en oeuvre des reformes pour une administration de developpement",
+          "statut": "Operationnel"
+        },
+        {
+          "nom": "Programme National d'Education a la Citoyennete (PNEC)",
+          "description": "Promotion des valeurs morales et ethiques chez les agents de l'Etat",
+          "statut": "En cours"
+        }
+      ],
+      "effectifs": {
+        "2025": 356,
+        "2026": 356,
+        "2027": 405,
+        "2028": 405
+      }
+    }
+  ]
+}

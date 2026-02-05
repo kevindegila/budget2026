@@ -1,0 +1,92 @@
+{
+  "departments": [
+    {
+      "code": "AL",
+      "name": "Alibori",
+      "capital": "Kandi",
+      "coordinates": [11.13, 2.94],
+      "keywords": ["Kandi", "Malanville", "Karimama", "Banikoara", "Gogounou", "Ségbana", "Alibori"]
+    },
+    {
+      "code": "AK",
+      "name": "Atacora",
+      "capital": "Natitingou",
+      "coordinates": [10.31, 1.38],
+      "keywords": ["Natitingou", "Boukoumbé", "Toucountouna", "Cobly", "Matéri", "Tanguiéta", "Kouandé", "Kérou", "Péhunco", "Atacora"]
+    },
+    {
+      "code": "AT",
+      "name": "Atlantique",
+      "capital": "Ouidah",
+      "coordinates": [6.55, 2.15],
+      "keywords": ["Ouidah", "Allada", "Kpomassè", "Tori-Bossito", "Zè", "Toffo", "Abomey-Calavi", "Sô-Ava", "Atlantique"]
+    },
+    {
+      "code": "BO",
+      "name": "Borgou",
+      "capital": "Parakou",
+      "coordinates": [9.35, 2.63],
+      "keywords": ["Parakou", "Tchaourou", "N'Dali", "Nikki", "Kalalé", "Pèrèrè", "Bembèrèkè", "Sinendé", "Borgou"]
+    },
+    {
+      "code": "CO",
+      "name": "Collines",
+      "capital": "Dassa-Zoumé",
+      "coordinates": [7.75, 2.18],
+      "keywords": ["Dassa", "Glazoué", "Savalou", "Bantè", "Savè", "Ouèssè", "Collines"]
+    },
+    {
+      "code": "CU",
+      "name": "Couffo",
+      "capital": "Aplahoué",
+      "coordinates": [6.93, 1.68],
+      "keywords": ["Aplahoué", "Djakotomey", "Dogbo", "Klouékanmè", "Lalo", "Toviklin", "Couffo"]
+    },
+    {
+      "code": "DO",
+      "name": "Donga",
+      "capital": "Djougou",
+      "coordinates": [9.70, 1.67],
+      "keywords": ["Djougou", "Copargo", "Ouaké", "Bassila", "Donga"]
+    },
+    {
+      "code": "LI",
+      "name": "Littoral",
+      "capital": "Cotonou",
+      "coordinates": [6.37, 2.43],
+      "keywords": ["Cotonou", "Littoral", "CNHU", "CHU", "port", "aéroport"]
+    },
+    {
+      "code": "MO",
+      "name": "Mono",
+      "capital": "Lokossa",
+      "coordinates": [6.64, 1.72],
+      "keywords": ["Lokossa", "Athiémé", "Bopa", "Comé", "Grand-Popo", "Houéyogbé", "Mono"]
+    },
+    {
+      "code": "OU",
+      "name": "Ouémé",
+      "capital": "Porto-Novo",
+      "coordinates": [6.50, 2.60],
+      "keywords": ["Porto-Novo", "Adjarra", "Adjohoun", "Aguégués", "Akpro-Missérété", "Avrankou", "Bonou", "Dangbo", "Sèmè-Kpodji", "Ouémé"]
+    },
+    {
+      "code": "PL",
+      "name": "Plateau",
+      "capital": "Sakété",
+      "coordinates": [7.07, 2.55],
+      "keywords": ["Sakété", "Ifangni", "Adja-Ouèrè", "Kétou", "Pobè", "Plateau"]
+    },
+    {
+      "code": "ZO",
+      "name": "Zou",
+      "capital": "Abomey",
+      "coordinates": [7.18, 1.99],
+      "keywords": ["Abomey", "Bohicon", "Agbangnizoun", "Covè", "Djidja", "Ouinhi", "Zagnanado", "Za-Kpota", "Zogbodomey", "Zou"]
+    }
+  ],
+  "national": {
+    "name": "National",
+    "keywords": ["national", "Bénin", "territoire", "pays"]
+  }
+}
