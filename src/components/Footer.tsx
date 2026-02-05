@@ -15,8 +15,16 @@ export function Footer() {
             <p className="text-gray-400 text-sm leading-relaxed">
               Une initiative citoyenne pour rendre le budget de l&apos;État béninois
               accessible et compréhensible à tous. Les données proviennent des Documents
-              de Programmation Pluriannuelle des Dépenses (DPPD) 2026-2028 publiés par
-              le Ministère de l&apos;Économie et des Finances.
+              de Programmation Pluriannuelle des Dépenses (DPPD) 2026-2028 disponibles sur{' '}
+              <a
+                href="https://budgetbenin.bj/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-green-400 hover:text-green-300 underline"
+              >
+                budgetbenin.bj
+              </a>
+              , le portail officiel du budget du Bénin.
             </p>
           </div>
 
@@ -30,8 +38,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/dashboard" className="hover:text-white transition-colors">
-                  Tableau de bord
+                <Link href="/analyse" className="hover:text-white transition-colors">
+                  Analyse
                 </Link>
               </li>
               <li>
@@ -40,46 +48,42 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/carte" className="hover:text-white transition-colors">
-                  Carte des projets
+                <Link href="/simulateur" className="hover:text-white transition-colors">
+                  Simulateur
                 </Link>
               </li>
               <li>
-                <Link href="/comparateur" className="hover:text-white transition-colors">
-                  Comparateur
+                <Link href="/glossaire" className="hover:text-white transition-colors">
+                  Glossaire
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Ressources */}
+          {/* Source officielle */}
           <div>
-            <h3 className="font-semibold text-lg mb-4">Ressources</h3>
+            <h3 className="font-semibold text-lg mb-4">Source officielle</h3>
+            <div className="bg-gray-800 rounded-lg p-4 mb-4">
+              <a
+                href="https://budgetbenin.bj/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-green-400 hover:text-green-300 font-medium transition-colors"
+              >
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+                budgetbenin.bj
+              </a>
+              <p className="text-gray-400 text-xs mt-2">
+                Portail officiel du budget de l&apos;État du Bénin
+              </p>
+            </div>
             <ul className="space-y-2 text-gray-400">
               <li>
-                <Link href="/ressources/methodologie" className="hover:text-white transition-colors">
-                  Méthodologie
+                <Link href="/glossaire" className="hover:text-white transition-colors">
+                  Glossaire budgétaire
                 </Link>
-              </li>
-              <li>
-                <Link href="/ressources/glossaire" className="hover:text-white transition-colors">
-                  Glossaire
-                </Link>
-              </li>
-              <li>
-                <Link href="/ressources/documents" className="hover:text-white transition-colors">
-                  Documents sources
-                </Link>
-              </li>
-              <li>
-                <a
-                  href="https://budget.gouv.bj"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-white transition-colors"
-                >
-                  Site officiel du budget ↗
-                </a>
               </li>
             </ul>
           </div>
