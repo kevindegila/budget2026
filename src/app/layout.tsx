@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import '@/styles/globals.css';
@@ -23,6 +24,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
+      <head>
+        <Script
+          defer
+          src="https://stats.kevindegila.com/script.js"
+          data-website-id="0b847b8c-0f26-4cba-9388-e4eac04541c8"
+          strategy="afterInteractive"
+        />
+      </head>
       <body className="min-h-screen flex flex-col">
         <Header />
         <main className="flex-grow">
